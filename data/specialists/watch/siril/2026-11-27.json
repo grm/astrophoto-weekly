@@ -1,0 +1,92 @@
+{
+  "series": "siril",
+  "checked_at": "2026-11-27",
+  "candidates": [
+    {
+      "id": "rolandet-osc-low-disk-development-resource",
+      "title": "Empilement multi-nuit : suivre le mode économe en disque, encore marqué Unreleased",
+      "source": "https://github.com/rolandet/siril-scripts/blob/main/CHANGELOG.md",
+      "source_date": null,
+      "discovered_at": "2026-11-13",
+      "kind": "ressource-a-decouvrir",
+      "status": "development-unreleased",
+      "version": "3.0.2 development",
+      "angle": "Une piste pour les mosaïques couleur : traiter les panneaux et nettoyer les intermédiaires propres à l'exécution, avec reprise et réserve d'espace. Le disque n'a pas besoin d'avaler toutes les nuits d'un seul coup.",
+      "verification": "README et CHANGELOG originaux relus le 27 novembre : le mode économe en disque reste sous Unreleased, les titres de code indiquent 3.0.2 et le README 3.0. Le changelog décrit la reprise, la suppression explicite des exécutions interrompues et l’estimation GZIP2 à partir de 24 images au plus. API GitHub Releases vide. Prérequis documenté du mode : Siril 1.4.4 ; README général : 1.4+. Licence non établie : chemin LICENSE essayé, HTTP 404. Ne pas conseiller une installation avant vérification de la licence et de la copie distribuée ; aucune sortie de novembre déduite."
+    },
+    {
+      "id": "svenesis-blink-comparator-resource",
+      "title": "Svenesis Blink Comparator : regarder les brutes avant de les écarter",
+      "source": "https://github.com/sramuschkat/Siril-Scripts/blob/main/Svenesis-BlinkComparator.py",
+      "source_date": null,
+      "discovered_at": "2026-11-13",
+      "kind": "ressource-a-decouvrir",
+      "status": "source-documentation-version-gap",
+      "version": "1.3.4 source; 1.2.8 guide",
+      "angle": "Comparer visuellement une série FITS et ses mesures de qualité avant l'empilement. Les actions sur les fichiers demandent de vérifier la version exacte, plutôt que de suivre un vieux guide au pied de la lettre.",
+      "verification": "README, en-tête du code et guide original relus : code 1.3.4, guide 1.2.8 et Siril ≥1.4.0 ; le code mentionne même 1.2.3 comme dernière version officiellement publiée. Le parcours actuel analyse les fichiers en place ; l’ancien guide décrit encore une séquence temporaire et le déplacement à la fermeture. Le code prévoit un déplacement des rejets et un journal des fichiers réellement déplacés. Licence GPL-3.0-or-later ; API Releases vide. Divergence inchangée, pas de nouvelle sortie datée ni de manipulation de fichiers testée."
+    },
+    {
+      "id": "siril-asteroid-hunting-official-resource",
+      "title": "Astéroïdes faibles : empiler sur le mouvement prévu plutôt que sur les étoiles",
+      "source": "https://siril.org/tutorials/asteroid_hunting/",
+      "source_date": null,
+      "discovered_at": "2026-11-13",
+      "kind": "ressource-a-decouvrir",
+      "status": "documented-resource",
+      "version": "Siril >=1.4",
+      "angle": "Une méthode documentée pour retrouver un objet connu trop faible sur chaque brute, à partir de son éphéméride et d'un empilement recalé sur son déplacement.",
+      "verification": "Guide officiel de Cécile Melis intégralement relu : Siril ≥1.4, séquence calibrée, astrométrie, éphémérides IMCCE puis alignement Comet/Asteroid sur deux positions. Le cas idéal conserve des translations sans rééchantillonnage ; retournement au méridien ou distorsion imposent d’exporter une séquence recalée. Exemple acquis le 29 janvier 2022 ; publication non confirmée, badge NEW insuffisant. Ressource gratuite encore pertinente, pas un nouveau tutoriel daté ni une découverte d’objet inconnu par la rédaction."
+    },
+    {
+      "id": "naztronomy-mono-101-master-profiles",
+      "title": "Naztronomy Mono 1.0.1 : retrouver les bons masters pour chaque filtre et panneau",
+      "source": "https://gitlab.com/free-astro/siril-scripts/-/blob/49099bda3d52f1817d720747eab35ea43b83da59/preprocessing/Naztronomy-Mono_PP.py",
+      "source_date": null,
+      "discovered_at": "2026-11-27",
+      "kind": "ressource-a-decouvrir",
+      "status": "documented-source-release-day-unconfirmed",
+      "version": "1.0.1",
+      "angle": "Prétraitement monochrome multi-nuit : profils de masters incluant les flats, noms de panneaux plus souples et regroupement des filtres à l’intérieur de chaque panneau, sans mélanger les tuiles.",
+      "verification": "Diff officiel GitLab du 24 novembre et code original GitHub main lus : 1.0.1, profils de télescope, Masters Only, extensions .fts et remplacement des espaces dans les noms de filtres. Le regroupement conserve les calibrations du premier jeu trouvé : à contrôler avant fusion. Code GPL-3.0-or-later ; requires 1.3.6, README recommande 1.4.1. Le champ BUILD indique 20260913, tandis que l’intégration GitLab est du 24 novembre : ni l’un ni l’autre ne prouve la première date de distribution. Dernière release GitHub du dépôt v2.0.0 du 6 novembre 2025, distincte du numéro du script. Aucun prétraitement exécuté."
+    },
+    {
+      "id": "siril-graxpert-wrapper-211-macos-model-manager",
+      "title": "GraXpert dans Siril : mieux gérer le chemin de l’application sur Mac",
+      "source": "https://gitlab.com/free-astro/siril-scripts/-/blob/f8be93443f24b8ef2b9dc9694ab5a1c9c20a01e3/processing/GraXpert-AI.py",
+      "source_date": null,
+      "discovered_at": "2026-11-27",
+      "kind": "ressource-a-decouvrir",
+      "status": "documented-source-release-day-unconfirmed",
+      "version": "wrapper 2.1.1",
+      "angle": "Le script accepte un paquet GraXpert.app et évite une ouverture invalide du gestionnaire de modèles quand aucun exécutable n’est configuré ; c’est le connecteur Siril, pas un nouveau modèle GraXpert.",
+      "verification": "Diff GitLab du 22 novembre et source actuelle 2.1.1 lus. Le résolveur ouvre Contents/MacOS et lit Info.plist ; le gestionnaire n’est montré que si son initialisation réussit. Exigences déclarées : sirilpy ≥0.8.6 et Siril ≥1.4.0-beta2 ; le traitement de configuration séparée pour sirilpy ≥1.1.13 vise Siril 1.5 en développement, sans rendre cette branche stable. Date de première distribution non établie : commit du 22 novembre seulement. L’en-tête distingue le code libre des modèles CC-BY-NC-SA-4.0. Aucun modèle téléchargé ni résultat testé."
+    },
+    {
+      "id": "siril-amsp-2017-calibration-reference",
+      "title": "AMSP : vérifier ses masters avant de confier toutes les nuits à l’assistant",
+      "source": "https://gitlab.com/free-astro/siril-scripts/-/blob/b9a0b9809cf1ddb8ba80b0675c7c0006d08ed597/preprocessing/AMSP.py",
+      "source_date": null,
+      "discovered_at": "2026-11-27",
+      "kind": "ressource-a-decouvrir",
+      "status": "documented-source-release-day-unconfirmed",
+      "version": "2.0.17",
+      "angle": "Un dossier possible sur la réutilisation des calibrations et le contrôle des associations de flats ; l’enjeu dépasse le simple changement de thème de l’interface.",
+      "verification": "En-tête, changelog, prérequis et diffs GitLab du 26 novembre lus. La source indique GPL-3.0-or-later et requiert Siril 1.4.0. Le changelog signale que les master darks créés avec AMSP 2.0.0–2.0.13 doivent être reconstruits (correction en 2.0.14), puis traite le choix des flats et la relance des calibrations locales. Le changement 2.0.17 suit l’apparence système claire/sombre. Les changements antérieurs du changelog n’ont pas de dates confirmées : aucun n’est annoncé comme sorti le 26 novembre. FITS avec en-têtes structurés requis ; compatibilité et résultats documentaires, aucun essai."
+    },
+    {
+      "id": "svenesis-mono-train-183-bias-matching",
+      "title": "ImageMono Train 1.8.3 : éviter un bias venu de la mauvaise caméra",
+      "source": "https://github.com/sramuschkat/Siril-Scripts/blob/main/Instructions/Svenesis-ImageMono-Train-Instructions.md",
+      "source_date": null,
+      "discovered_at": "2026-11-27",
+      "kind": "ressource-a-decouvrir",
+      "status": "documented-source-release-day-unconfirmed",
+      "version": "1.8.3",
+      "angle": "Le guide documente l’appariement du bias à la caméra, au gain, au binning, à la taille et à la température ; intérêt pratique pour une bibliothèque de calibrations partagée.",
+      "verification": "Guide original, sections installation, limites API et changements 1.8.3, plus en-tête et garde de version du code lus : Siril ≥1.4.0, sirilpy ≥1.0.0, GPL-3.0-or-later. Guide et code concordent en 1.8.3. L’auteur décrit une incompatibilité de dimensions corrigée par le filtrage des bias ; ce retour n’a pas été reproduit. Les appels optionnels manquants sont annoncés dans le journal et output.md ; le résultat reste linéaire. Aucune release GitHub et date de distribution non établie : ressource documentée, pas actualité datée."
+    }
+  ],
+  "decision": "off-week",
+  "coverage_notes": "Passe Siril indépendante achevée avant toute recherche Photoshop. Contrat/configuration, deux éditions finales, leurs soumissions concordantes, historique propre et snapshots des 30 octobre et 13 novembre lus ; aucune soumission en attente ni veille du jour. Ancrage 6 novembre : créneau précédent 20 novembre déjà pourvu, fenêtre de publication fermée aujourd’hui ; prochain créneau 4 décembre. Sources relues : accueil, téléchargement, notes stables 1.4.5 et API GitLab Releases/tags (1.4.5 du 28 octobre à Paris reste la dernière), actualités RCE et livre, index des tutoriels, guide des astéroïdes et catalogue Python. Le compte rendu RCE du 16 novembre ne détaille pas de nouvelle fonction ; le livre ne confirme toujours pas les éditions allemande/espagnole prévues. Dépôt officiel consulté par API : liste des commits depuis le 13 novembre, arbre processing et diffs GraXpert, Naztronomy Mono et AMSP, sources correspondantes et Aberration Remover inchangé 1.2.0 déjà couvert. Dépôts originaux Rolandet, Svenesis et Naztronomy : README, changelogs/guides, code pertinent et Releases ; Asterion reste 0.5.0 du 11 novembre, intégration déjà couverte. RC Astro reste 2.6.11 du 6 novembre, déjà couvert ; matrices CLI StarNet/DeepSNR 2.6.2/1.3.2 relues, pas de nouvelle release récente. Recherche ciblée des tutoriels/expériences : le guide Webcam Astronomy lu indique une révision le 25 novembre, pas une première publication ; il reformule surtout la documentation, non retenu comme nouveau tutoriel. SyQon Studio : connecteur officiel 1.5.2 lu, produit payant ; site original siril.syqon.it inaccessible (HTTP 503 via accès direct et échec du lecteur web), aucune sortie ni compatibilité du produit déduite. Les dates de commits sont conservées uniquement comme traces de vérification. Aucun Discord privé ni vidéo consulté ; aucun logiciel, script ou traitement d’image exécuté. Ressources à revérifier au prochain créneau ; pas de soumission, déploiement ou envoi Discord aujourd’hui."
+}
