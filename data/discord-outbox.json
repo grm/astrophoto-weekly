@@ -101,7 +101,9 @@
     {
       "series": "general",
       "slug": "013",
-      "status": "sending"
+      "status": "sent",
+      "message_id": "1575952670445797476",
+      "channel_id": "1546851276103614514"
     }
   ]
 }
