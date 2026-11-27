@@ -1,0 +1,70 @@
+{
+  "issue": "---\nnumber: 13\ndate: 2026-11-27\ntitle: \"Les extensions changent de cap, les étoiles restent au rendez-vous\"\ndescription: \"Migration RC Astro, PixInsight, mise en station SharpCap, alignement APP et vingt heures de poussières interstellaires.\"\ntags:\n  - traitement\n  - acquisition\n  - ciel nocturne\n---\n\n# 🌌 ASTROPHOTO WEEKLY #013 — 27 novembre 2026\n\nCette semaine, moins de nouveaux cartons à déballer, davantage de logiciels à surveiller. Entre les migrations d'extensions, les outils d'acquisition et les photons durement gagnés, il y a de quoi occuper un week-end nuageux.\n\n## 🔥 LE GROS MORCEAU\n\n### RC Astro : préparez la migration avant le 11 décembre\n\nL'annonce du 20 novembre fixe au 11 décembre la fermeture des anciens dépôts individuels de BlurXTerminator, NoiseXTerminator et StarXTerminator. Le module commun, disponible depuis juillet, simplifie l'installation et l'activation et élargit la compatibilité GPU sous Windows. Ce n'est pas une nouvelle génération d'algorithmes : c'est la fin d'un mode de distribution. Vérifiez que vos licences sont regroupées sous un même compte avant de migrer. Si elles sont dispersées, l'éditeur recommande de contacter son assistance. Gardez une sauvegarde de votre configuration et testez vos processus habituels avant une grosse session de traitement.\n\n[Source](https://www.rc-astro.com/legacy-pixinsight-repositories-to-be-retired-on-friday-11-december-2026/)\n\n### PixInsight : un nouveau build, et des questions sur les extensions\n\nLe site officiel annonce le build 1719 de Lockhart pour Linux, macOS et Windows. La même semaine éditoriale voit des prises de position de l'éditeur sur son écosystème, notamment à propos du processus GraXpert. Pour les utilisateurs, le sujet dépasse la simple mise à jour : les chaînes de traitement dépendent souvent de modules tiers. Ne confondons pas une déclaration de l'éditeur avec une expertise indépendante des différends. Nous n'avons pas confirmé les détails d'une éventuelle nouvelle accélération GPU et ne les annonçons donc pas. Avant de changer de version, inventoriez les extensions indispensables et vérifiez leur disponibilité.\n\n[Source](https://pixinsight.net/)\n\n## 🧠 DANS LA MOULINETTE À PIXELS\n\n### APP : l'alignement gagne en robustesse\n\nLe développeur a publié la bêta 49 le 26 novembre, en annonçant un alignement plus robuste et des corrections. C'est particulièrement pertinent pour les champs difficiles et les mosaïques, où un mauvais recalage peut contaminer toute l'intégration. Les détails de l'amélioration et les gains chiffrés ne sont pas établis dans l'annonce courte. Le bon test consiste à reprendre un jeu de données qui posait problème, avec la même image de référence, et à comparer les résidus d'alignement et les raccords. Toujours une bêta : conservez votre version de secours.\n\n[Source](https://www.astropixelprocessor.com/community/)\n\n## 🛰️ SOUS LES ÉTOILES\n\n### SharpCap : la 4.2 approche de la sortie stable\n\nPremière version candidate de la branche 4.2, publiée le 23 novembre. Quand la monture est éloignée du pôle d'environ cinq degrés ou davantage, le logiciel peut afficher une aide directionnelle s'il connaît les coordonnées géographiques du site. Pratique pour une installation nomade ou une monture déplacée : on évite de tourner les vis dans le mauvais sens pendant dix minutes. Cette aide ne dispense pas de la mesure finale de l'erreur polaire. La branche reste candidate, exclusivement 64 bits, sous Windows 10 ou ultérieur.\n\n[Source](https://www.sharpcap.co.uk/sharpcap/sharpcap-downloads/sharpcap-4-2-beta)\n\n## 👀 ON GARDE UN ŒIL DESSUS\n\n### NOVA : piloter son observatoire depuis un navigateur\n\nLe forum INDI signale une discussion active le 22 novembre autour de NOVA, présenté comme un environnement d'acquisition accessible depuis un navigateur sur le réseau local. L'idée mérite attention : découpler l'interface de pilotage de la machine reliée aux instruments. Cela pourrait faciliter les installations sans écran et les postes de contrôle multiples. Il s'agit ici d'un signal communautaire, pas d'un banc d'essai ni d'une certification de compatibilité. Avant toute utilisation autonome, vérifiez les pilotes, la gestion des interruptions et le comportement en cas de perte réseau.\n\n[Source](https://forum.indilib.org/top)\n\n## 🔧 LA TECHNIQUE QUI VAUT LE DÉTOUR\n\n### SH2-187 : le grand champ autour d'une petite usine à étoiles\n\nPatrick A. Cosgrove a publié le 25 novembre un compte rendu de SH2-187, obtenu avec une William Optics FLT132 et 17,5 heures de données SHO et d'étoiles RGB. Le choix du champ permet de replacer le cœur lumineux dans son environnement de poussières et de filaments. C'est une bonne illustration de l'intérêt de réserver du temps aux étoiles en couleurs naturelles tout en exploitant le contraste des filtres étroits. Le bilan de terrain reste celui de l'auteur : il ne constitue pas une comparaison contrôlée entre instruments.\n\n[Source](https://cosgrovescosmos.com/)\n\n## 🖼️ L’IMAGE QUI NOUS A FAIT LEVER UN SOURCIL\n\n### L'image qui nous a fait lever un sourcil : vingt heures pour LDN 1251\n\nDavid Cruz montre, dans l'APOD du 23 novembre, l'apparition progressive de la nébuleuse obscure LDN 1251 jusqu'à vingt heures d'intégration. L'intérêt n'est pas seulement esthétique : la progression révèle combien les structures faibles dépendent du signal réellement accumulé. Le traitement final rend les poussières plus lisibles, mais ne remplace pas les photons. Pour vos propres projets, comparez des intégrations partielles avec un étirement identique et sans réduction de bruit agressive. Voilà un excellent antidote à la tentation du curseur magique.\n\n[Source](https://science.nasa.gov/image-article/apod-2026-november-23-the-emergence-of-dark-nebula-lynds-1251/)\n\n## 🌑 À SHOOTER BIENTÔT\n\n### À shooter : Hartley-IRAS au périhélie\n\nLa comète 161P atteint son périhélie le 27 novembre. Astronomy rapporte une magnitude voisine de 10 à 11 et une coma verdâtre, sans queue marquée. Dans la Flèche, le champ riche en étoiles constitue un joli défi pour la séparation comète-étoiles. La fenêtre avant le lever de la Lune redevient favorable, mais sa durée dépend du lieu. Vérifiez les éphémérides locales et privilégiez les premières heures de nuit. Choisissez des poses assez courtes pour limiter le déplacement apparent, puis comparez un empilement sur les étoiles et un autre sur la comète. Ne promettons pas une grande queue : la beauté de ce sujet réside surtout dans son contraste avec le champ stellaire.\n\n[Source](https://www.astronomy.com/observing/the-sky-today-friday-november-27-2026/)\n\n## 🧪 LE TRUC À TESTER CE WEEK-END\n\nPrenez un ancien projet difficile à aligner et comparez deux traitements à paramètres constants. Gardez les mêmes brutes, la même référence et le même étirement. Examinez les étoiles dans les coins, les raccords et le bruit avant de juger la nouvelle version. Un résultat reproductible vaut mieux qu'une impression devant une miniature.\n\n## 🥤 LE MOT DE LA FIN\n\nLes logiciels évoluent, les procédures aussi. Mais une sauvegarde et un bon ciel restent deux accessoires étonnamment difficiles à remplacer. Belles nuits à toutes et tous !\n",
+  "digest": "🌌 **AstroPhoto Weekly #013 — Les extensions changent de cap**\n\nCette semaine, les logiciels bougent et les poussières réclament des photons.\n\n🧠 RC Astro : migration à préparer avant le 11 décembre.\n🔭 SharpCap 4.2 : première version candidate et aide à la mise en station.\n🧩 APP bêta 49 : alignement plus robuste.\n🖼️ LDN 1251 : vingt heures pour révéler les poussières.\n☄️ Hartley-IRAS : une comète à tenter en début de nuit.\n\nLire l’édition complète : [URL]",
+  "topics": {
+    "rcastro-legacy-retirement-dec2026": {
+      "issue": 13,
+      "date": "2026-11-20",
+      "status": "announced",
+      "version": "Unified Suite",
+      "source": "https://www.rc-astro.com/legacy-pixinsight-repositories-to-be-retired-on-friday-11-december-2026/",
+      "angle": "Legacy repository retirement"
+    },
+    "pixinsight-build1719-nov2026": {
+      "issue": 13,
+      "date": "2026-11-20",
+      "status": "released",
+      "version": "1.9.6 build 1719",
+      "source": "https://pixinsight.net/",
+      "angle": "New build and ecosystem discussion"
+    },
+    "app-beta49-registration-nov26": {
+      "issue": 13,
+      "date": "2026-11-26",
+      "status": "beta",
+      "version": "2.0.0-beta49",
+      "source": "https://www.astropixelprocessor.com/community/",
+      "angle": "Registration robustness"
+    },
+    "sharpcap-15396-rc-polar": {
+      "issue": 13,
+      "date": "2026-11-23",
+      "status": "release candidate",
+      "version": "4.2.15396.0",
+      "source": "https://www.sharpcap.co.uk/sharpcap/sharpcap-downloads/sharpcap-4-2-beta",
+      "angle": "Polar alignment assistance"
+    },
+    "nova-browser-indi-nov22": {
+      "issue": 13,
+      "date": "2026-11-22",
+      "status": "community project",
+      "version": null,
+      "source": "https://forum.indilib.org/top",
+      "angle": "Browser-based acquisition community discussion"
+    },
+    "cosgrove-sh2187-nov25": {
+      "issue": 13,
+      "date": "2026-11-25",
+      "status": "field report",
+      "version": null,
+      "source": "https://cosgrovescosmos.com/",
+      "angle": "17.5 hours SHO and RGB stars"
+    },
+    "apod-ldn1251-nov23": {
+      "issue": 13,
+      "date": "2026-11-23",
+      "status": "published image",
+      "version": null,
+      "source": "https://science.nasa.gov/image-article/apod-2026-november-23-the-emergence-of-dark-nebula-lynds-1251/",
+      "angle": "Exposure progression"
+    },
+    "hartley-iras-perihelion-nov27": {
+      "issue": 13,
+      "date": "2026-11-27",
+      "status": "imaging opportunity",
+      "version": null,
+      "source": "https://www.astronomy.com/observing/the-sky-today-friday-november-27-2026/",
+      "angle": "Perihelion and evening moon-free window"
+    }
+  }
+}
