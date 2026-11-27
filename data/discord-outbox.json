@@ -90,6 +90,11 @@
       "status": "sent",
       "message_id": "1575850919285751858",
       "channel_id": "1575850919285751858"
+    },
+    {
+      "series": "nina",
+      "slug": "003",
+      "status": "pending"
     }
   ]
 }

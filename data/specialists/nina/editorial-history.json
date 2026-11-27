@@ -1,5 +1,5 @@
 {
-  "last_issue": 2,
+  "last_issue": 3,
   "topics": {
     "nina-32hf1rc2-acquisition-branch-review": {
       "issue": 1,
@@ -48,6 +48,38 @@
       "version": "5.11.0.0",
       "source": "https://github.com/tcpalmer/nina.plugin.targetscheduler/releases/tag/v5.11.0.0",
       "angle": "5 novembre : intégration de Target Planning, exploration sans modifier les cibles ; distinct de Scheduler Preview et de la stable 3.2."
+    },
+    "astro-pm-1802-project-altitude-limit": {
+      "issue": 3,
+      "date": "2026-11-27",
+      "status": "released-plugin",
+      "version": "1.8.0.2",
+      "source": "https://github.com/Josh-Jones-76/AstroPM.NINA.Plugin/releases/tag/1.8.0.2",
+      "angle": "24 novembre : limite d’altitude par projet, interruption avant dépassement et rotation équitable des panneaux ; desktop commercial distinct du plugin."
+    },
+    "dither-statistics-1603-phd2-log-levels": {
+      "issue": 3,
+      "date": "2026-11-27",
+      "status": "released-plugin",
+      "version": "1.6.0.3",
+      "source": "https://github.com/Thierrytsch/NINA-DitherStatistics/releases/tag/1.6.0.3",
+      "angle": "24 novembre : événements normaux de guidage déclassés, raison des véritables alertes conservée ; aucune promesse d’amélioration du guidage."
+    },
+    "two-point-polar-1561-input-and-solving": {
+      "issue": 3,
+      "date": "2026-11-27",
+      "status": "released-plugin",
+      "version": "1.5.6.1; 1.5.6.0",
+      "source": "https://github.com/nirzons/TwoPointPolarAlignment/releases/tag/v1.5.6.1",
+      "angle": "22 novembre : saisie numérique corrigée, nouveautés de stabilisation et résolution attribuées séparément à 1.5.6.0 du même jour."
+    },
+    "observatory-planner-1110-failed-park-handling": {
+      "issue": 3,
+      "date": "2026-11-27",
+      "status": "released-plugin",
+      "version": "1.1.1.0",
+      "source": "https://github.com/nikunj3685/nina-observatory-planner/releases/tag/1.1.1.0",
+      "angle": "17 novembre : toit laissé ouvert sur échec de parcage, autres actions 4 End pouvant continuer ; moniteur déconnecté et limites du mode dôme explicités."
     }
   }
 }
