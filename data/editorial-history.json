@@ -1,5 +1,5 @@
 {
-  "last_issue": 12,
+  "last_issue": 13,
   "topics": {
     "blurxterminator-ml5": {
       "issue": 1,
@@ -936,6 +936,70 @@
       "version": null,
       "source": "https://skyandtelescope.org/astronomy-news/observing-news/this-weeks-sky-at-a-glance-november-20-29/",
       "angle": "Venus near peak brightness and Uranus in Taurus imaging opportunities"
+    },
+    "rcastro-legacy-retirement-dec2026": {
+      "issue": 13,
+      "date": "2026-11-20",
+      "status": "announced",
+      "version": "Unified Suite",
+      "source": "https://www.rc-astro.com/legacy-pixinsight-repositories-to-be-retired-on-friday-11-december-2026/",
+      "angle": "Legacy repository retirement"
+    },
+    "pixinsight-build1719-nov2026": {
+      "issue": 13,
+      "date": "2026-11-20",
+      "status": "released",
+      "version": "1.9.6 build 1719",
+      "source": "https://pixinsight.net/",
+      "angle": "New build and ecosystem discussion"
+    },
+    "app-beta49-registration-nov26": {
+      "issue": 13,
+      "date": "2026-11-26",
+      "status": "beta",
+      "version": "2.0.0-beta49",
+      "source": "https://www.astropixelprocessor.com/community/",
+      "angle": "Registration robustness"
+    },
+    "sharpcap-15396-rc-polar": {
+      "issue": 13,
+      "date": "2026-11-23",
+      "status": "release candidate",
+      "version": "4.2.15396.0",
+      "source": "https://www.sharpcap.co.uk/sharpcap/sharpcap-downloads/sharpcap-4-2-beta",
+      "angle": "Polar alignment assistance"
+    },
+    "nova-browser-indi-nov22": {
+      "issue": 13,
+      "date": "2026-11-22",
+      "status": "community project",
+      "version": null,
+      "source": "https://forum.indilib.org/top",
+      "angle": "Browser-based acquisition community discussion"
+    },
+    "cosgrove-sh2187-nov25": {
+      "issue": 13,
+      "date": "2026-11-25",
+      "status": "field report",
+      "version": null,
+      "source": "https://cosgrovescosmos.com/",
+      "angle": "17.5 hours SHO and RGB stars"
+    },
+    "apod-ldn1251-nov23": {
+      "issue": 13,
+      "date": "2026-11-23",
+      "status": "published image",
+      "version": null,
+      "source": "https://science.nasa.gov/image-article/apod-2026-november-23-the-emergence-of-dark-nebula-lynds-1251/",
+      "angle": "Exposure progression"
+    },
+    "hartley-iras-perihelion-nov27": {
+      "issue": 13,
+      "date": "2026-11-27",
+      "status": "imaging opportunity",
+      "version": null,
+      "source": "https://www.astronomy.com/observing/the-sky-today-friday-november-27-2026/",
+      "angle": "Perihelion and evening moon-free window"
     }
   }
 }

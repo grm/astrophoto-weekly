@@ -97,6 +97,11 @@
       "status": "sent",
       "message_id": "1575851362388938832",
       "channel_id": "1575851362388938832"
+    },
+    {
+      "series": "general",
+      "slug": "013",
+      "status": "pending"
     }
   ]
 }
