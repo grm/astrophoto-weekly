@@ -87,7 +87,9 @@
     {
       "series": "pixinsight",
       "slug": "003",
-      "status": "sending"
+      "status": "sent",
+      "message_id": "1575850919285751858",
+      "channel_id": "1575850919285751858"
     }
   ]
 }
