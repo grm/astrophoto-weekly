@@ -1,5 +1,5 @@
 {
-  "last_issue": 2,
+  "last_issue": 3,
   "topics": {
     "siril-145-stacking-python-maintenance": {
       "issue": 1,
@@ -48,6 +48,22 @@
       "version": "Asterion 0.5.0; Siril >=1.4",
       "source": "https://github.com/asterion-solver/asterion/blob/v0.5.0/integrations/siril/README.md",
       "angle": "Guide d’intégration : image chargée, exécutable et catalogue séparés, ordre des lignes et automatisation ; date de la release générale distincte de celle du script."
+    },
+    "halo-swatter-12-siril-reflection-halos": {
+      "issue": 3,
+      "date": "2026-12-04",
+      "status": "released-catch-up",
+      "version": "1.2",
+      "source": "https://cloudyagain.com/halo-swatter/",
+      "angle": "Rattrapage du2novembre : modèle de halo et inspection manuelle sur copie linéaire, MIT ; intégration Siril du2décembreUTC distincte."
+    },
+    "umbra-0271-broadband-stretch-color-modes": {
+      "issue": 3,
+      "date": "2026-12-04",
+      "status": "documented-source-release-day-unconfirmed",
+      "version": "0.27.1",
+      "source": "https://gitlab.com/Kishanhpatel/umbra-isochromatic-stretch/-/blob/main/README.md",
+      "angle": "Dossier large bande linéaire : réglages Balanced/Isochromatic, exclusions dual-band/SHO/HOO, aperçu et limites ; pas de sortie datée déduite d’un commit."
     }
   }
 }
