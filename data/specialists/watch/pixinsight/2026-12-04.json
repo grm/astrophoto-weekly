@@ -1,0 +1,92 @@
+{
+  "series": "pixinsight",
+  "checked_at": "2026-12-04",
+  "candidates": [
+    {
+      "id": "crinconlab-views-propagator-100",
+      "title": "29 novembre 2026 — Views Propagator 1.0.0 : retrouver les mêmes aperçus sur plusieurs images",
+      "source": "https://github.com/crinconlab/pixinsight-scripts/blob/main/docs/releases/2026.11.29/RELEASE_NOTES.txt",
+      "source_date": "2026-11-29",
+      "discovered_at": "2026-12-04",
+      "kind": "actualite",
+      "status": "released",
+      "version": "1.0.0",
+      "angle": "Copier noms et rectangles d’aperçu pour comparer les mêmes zones sur des images de mêmes dimensions.",
+      "verification": "README, manuel et notes de distribution lus, index XML releaseDate=20261129 vérifié. Le manuel exige PixInsight ≥1.9.4 V8 ; paquet validé par l’auteur sous 1.9.6 build 1719. Ne copie ni les pixels principaux ni les retouches des aperçus ; dimensions égales ne prouvent pas l’alignement. Remplacement optionnel : perte des retouches de l’aperçu existant ; erreur en cours de copie : opérations précédentes conservées ; aucun enregistrement automatique. Contrôles rapportés par l’auteur, pas réalisés ici."
+    },
+    {
+      "id": "crinconlab-rgb-ha-0159-solving",
+      "title": "27 novembre 2026 — RGB Ha Blend 0.15.9 : choisir comment résoudre et recaler les images",
+      "source": "https://github.com/crinconlab/pixinsight-scripts/blob/main/docs/releases/2026.11.27/RELEASE_NOTES.txt",
+      "source_date": "2026-11-27",
+      "discovered_at": "2026-12-04",
+      "kind": "actualite",
+      "status": "released",
+      "version": "0.15.9",
+      "angle": "Quatre modes explicites pour combiner RGB et bande étroite ; Already solved ne signifie pas déjà aligné.",
+      "verification": "Notes et README originaux lus : Blind solving, ImageSolver, Stars par défaut et Already solved ; résolution sur copies temporaires, réutilisation des solutions et adaptation au recadrage commun. Aucun téléchargement automatique de base. Paquet pour PI1.9.6, signatures vérifiées sous build1719 selon l’auteur. Test de base absente simulé, pas validation native sur installation réellement privée de catalogue. Relire le manuel complet et les licences des dépendances avant conseil détaillé."
+    },
+    {
+      "id": "crinconlab-focal-blend-01114-rasterizer",
+      "title": "28 novembre 2026 — Focal Length Blend 0.11.14 : construire les masques polygonaux autrement",
+      "source": "https://github.com/crinconlab/pixinsight-scripts/blob/main/docs/releases/2026.11.28/RELEASE_NOTES.txt",
+      "source_date": "2026-11-28",
+      "discovered_at": "2026-12-04",
+      "kind": "actualite",
+      "status": "released",
+      "version": "0.11.14",
+      "angle": "Le remplissage par colonnes remplace une expression PixelMath par pixel ; ne pas promettre un gain chronométré.",
+      "verification": "Notes et README lus : contours concaves, transition gaussienne symétrique et limitation astrométrique conservés. Cinq comparaisons natives rapportées avec masques identiques, essai sur images réelles annoncé par l’auteur ; aucun essai ici. Paquet pour PI1.9.6, vérifié par l’auteur sous1719. Aucun nouveau principe d’assemblage déduit."
+    },
+    {
+      "id": "starnet-deepsnr-pi-20261127-packaging",
+      "title": "27 novembre 2026 — StarNet2 2.6.2 et DeepSNR 1.3.2 : nouveaux paquets, traitement inchangé",
+      "source": "https://starnetastro.com/pi-modules/",
+      "source_date": "2026-11-27",
+      "discovered_at": "2026-12-04",
+      "kind": "actualite",
+      "status": "released",
+      "version": "StarNet2 2.6.2-0241; DeepSNR 1.3.2-0147",
+      "angle": "Mettre à jour la distribution sans attendre un nouveau modèle ; distinguer GPU natif ARM64 et Rosetta.",
+      "verification": "Page spécifique intégralement lue via HTTP direct après échec du lecteur web : date du 27 novembre dans la matrice. PI≥1.9.6, ONNX/ORT fourni par PixInsight sur x64 et CoreML sur Apple Silicon. Conformité CPD et déplacement des fichiers macOS vers bin ; traitement annoncé inchangé. Pas de DirectML sur Windows/Linux, CUDA NVIDIA ou CPU. PI x64 sur Apple Silicon sans accélération GPU ; tests Intel physiques non effectués par l’auteur. Les paquets PI1.9.4/1.9.5 sont retirés. Aucun test de migration ici."
+    },
+    {
+      "id": "exposure-check-032-guided-workflow",
+      "title": "23 novembre 2026 — Exposure Check 0.3.2 : comprendre l’image avant de choisir la prochaine pose",
+      "source": "https://miklosoft.se/tools/pixinsight-exposure-check/",
+      "source_date": "2026-11-23",
+      "discovered_at": "2026-12-04",
+      "kind": "actualite",
+      "status": "published-author-date",
+      "version": "0.3.2",
+      "angle": "Une analyse indicative des poses et un parcours guidé de traitement ; les étoiles ne livrent pas un réglage universel.",
+      "verification": "Page originale entière lue : PI≥1.9.0, MLDenoise≥1.9.5 ; script gratuit GPL-3.0, dépôt annoncé non signé. Pour les conseils d’exposition, brute calibrée ou master dark/bias nécessaire afin de ne pas confondre offset et ciel. Le parcours Simple utilise les outils natifs ; Advanced inclut RC Astro payant avec alternatives citées. Script annoncé en lecture seule, recommandations fondées sur mesures et modèle caméra. Date affichée près de la version, à recontrôler avec la distribution avant publication ; aucune installation ni précision des recommandations testée."
+    },
+    {
+      "id": "tg-astro-bucket-list-planning-resource",
+      "title": "Ressource — Astro Bucket List 0.47.2 : préparer les fenêtres de visibilité et protéger ses listes",
+      "source": "https://norman123al.github.io/TGScripts/TGScripts_repository/doc/scripts/AstroBucketList/AstroBucketList.html",
+      "source_date": null,
+      "discovered_at": "2026-11-06",
+      "kind": "ressource-a-decouvrir",
+      "status": "documented-resource",
+      "version": "0.47.2",
+      "angle": "Poursuivre la piste non publiée des profils de site et horizons ; nouveau prérequis build1719 et sauvegarde .bak à expliquer.",
+      "verification": "Catalogue et guide actuels lus : PI1.9.6 build1719 minimum, bibliothèques SkyChartGenerator/AnnotateImage. Sauvegarde hors installation, fichier .bak de la version immédiatement précédente et récupération signalée en cas d’erreur. Éphémérides locales, échantillonnage deux minutes/interpolation ; très courtes fenêtres approximatives, pas de météo ni de contraintes mécaniques. Le 25 novembre du catalogue est un commit, pas une sortie. Ressource jamais publiée ; identité de la veille précédente conservée. Aucun plan exécuté."
+    },
+    {
+      "id": "tg-sqr-0783-trail-masks-reviewed-integration",
+      "title": "Ressource — Subframe Quality Review 0.78.3 : masquer les traînées puis refaire un master contrôlé",
+      "source": "https://norman123al.github.io/TGScripts/TGScripts_repository/doc/scripts/SubframeQualityReview/SubframeQualityReview.html",
+      "source_date": null,
+      "discovered_at": "2026-12-04",
+      "kind": "ressource-a-decouvrir",
+      "status": "documented-resource",
+      "version": "0.78.3",
+      "angle": "Angle nouveau depuis la revue 0.55.3 du numéro002 : copies réparées et intégration des poses retenues, pas seulement export d’une instance WBPP.",
+      "verification": "Guide actuel, parcours et section5 lus : masques de traînées mettent les pixels à zéro dans des copies XISF ; les autres poses fournissent le signal lors de l’intégration. Si toutes sont masquées au même endroit, données absentes. Pas d’inpainting génératif décrit. Source recalée intacte ; contrôle Blink conseillé. Au moins trois poses retenues, setup WBPP et données de normalisation/poids disponibles ; pas de nouveau drizzle. PI≥1.9.6 + ImageAnalysis ; paquet actuel≥build1719. Date du 28 novembre=commit, première sortie non confirmée ; nouveau sujet distinct requis avant publication."
+    }
+  ],
+  "decision": "off-week",
+  "coverage_notes": "Passe PixInsight complète et indépendante achevée avant N.I.N.A. Contrat et série relus ; éditions001–003, soumissions001–003, historique propre et veilles6/20novembre examinés ; aucune soumission en attente ni snapshot du jour. Créneau27novembre déjà pourvu, 4décembre hors fenêtre ; prochain11décembre. Sources actuelles : index officiel et article détaillé build1719 récupéré via HTTP exact avec dates HTML (20novembre) ; WBPP3.2.2 et évolutions CPU/GPU déjà couverts, aucune nouvelle build confirmée. RC Astro toujours2.6.11 du6novembre, maintenance commerciale déjà couverte, échéance12décembre pas release. StarNet/DeepSNR : matrices spécifiques lues, évolutions du27novembre retenues. C_Rinconlab : README complet, XML et notes27/28/29novembre, manuel Views Propagator lus ; PolyMask1.0.1 inchangé. TGScripts : catalogue, guides actuels AstroBucketList et SubframeQualityReview, prérequis/dates de commit distingués ; LRGB Deconvolution Match1.14.3 toujours outil tiers dépendant de BlurXTerminator commercial, pas nouveauté présumée. Recherche ciblée sur annonces, scripts, tutoriels et expériences des14derniers jours : article ScopeTrader du3décembre reprenant1719 non confondu avec nouvelle release ; annuaire Philippe Bernhard utilisé seulement pour découvrir les pistes, ses notices parfois anciennes non reprises comme preuves. AutoIntegrate : site et message original v1.88 «test auto stretching auto tools» lus, comportements Auto et correctifs décrits mais versions de test et date de distribution à consolider avant sélection ; aucune stabilité déduite du numéro. Exposure Check lu chez l’auteur avec réserve sur dépôt non signé et conseils modélisés. Distributed WBPP : page auteur relue, retrait31octobre inchangé déjà couvert, WBPP natif distinct. Aucun logiciel, benchmark, image ou signature testé ; aucun Discord privé ni vidéo consulté. Toutes les pistes seront revérifiées ; pas de soumission, déploiement ou Discord."
+}
