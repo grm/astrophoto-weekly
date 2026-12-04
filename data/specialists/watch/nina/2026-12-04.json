@@ -1,0 +1,104 @@
+{
+  "series": "nina",
+  "checked_at": "2026-12-04",
+  "candidates": [
+    {
+      "id": "qsm-1440-bright-star-halo",
+      "title": "4 décembre 2026 — QSM 1.4.4.0 : repérer les halos qui gonflent autour des étoiles brillantes",
+      "source": "https://github.com/astropuzzo/QualitySessionMeter/releases/tag/1.4.4.0",
+      "source_date": "2026-12-04",
+      "discovered_at": "2026-12-04",
+      "kind": "actualite",
+      "status": "author-release-catalog-lags-nightly-required",
+      "version": "1.4.4.0",
+      "angle": "Suivre un indice relatif de halo pour repérer une dégradation avant que le champ perde beaucoup d’étoiles ; ne pas en faire un détecteur météo infaillible.",
+      "verification": "Release originale publiée le4décembre à07:50UTC, README et SETTINGS au tag lus. Étoile saturée nécessaire ; revue dès2× le niveau propre, rejet par défaut dès4× si Reject Bright-star Halo activé, seuil réglable2–20×. Export des mesures et correction Apply des suggestions. Windowsx64, .NET10, N.I.N.A.≥3.3.0.1057 nightly. Catalogue inspecté : dernière entrée1.4.3.2, pas encore1.4.4.0 au contrôle ; ne pas promettre disponibilité dans le gestionnaire. Les performances viennent de l’auteur, aucun test ni diagnostic météo ici."
+    },
+    {
+      "id": "observatory-planner-1200-clock-window-horizon",
+      "title": "3 décembre 2026 — Observatory Planner 1.2.0.0 : respecter l’heure de fin d’une cible",
+      "source": "https://github.com/nikunj3685/nina-observatory-planner/releases/tag/1.2.0.0",
+      "source_date": "2026-12-03",
+      "discovered_at": "2026-12-04",
+      "kind": "actualite",
+      "status": "released-plugin",
+      "version": "1.2.0.0",
+      "angle": "Éviter une réouverture et un pointage après une fenêtre déjà terminée ; rendre l’horizon visible sans lui attribuer un veto automatique.",
+      "verification": "Release du3décembre03:59UTC, README au tag et manifeste officiels lus. Comparaison des heures après conversion des limites d’altitude ; côté du méridien conservé lors du changement de verrou. Anciennes listes : ancien comportement jusqu’à édition de la limite. Horizon personnalisé tracé dans Planning tools mais NON utilisé par le planificateur pour choisir les cibles. Minimum3.2.0.9001, MPL-2.0. Évolution distincte du parcage raté présenté en003 ; tests de l’auteur seulement, aucun toit ni monture piloté."
+    },
+    {
+      "id": "ground-station-3220-profile-queue",
+      "title": "29 novembre 2026 — Ground Station 3.2.2.0 : envoyer les images vers la bonne destination après un changement de profil",
+      "source": "https://github.com/daleghent/nina-ground-station/releases/tag/3.2.2.0",
+      "source_date": "2026-11-29",
+      "discovered_at": "2026-12-04",
+      "kind": "actualite",
+      "status": "released-plugin",
+      "version": "3.2.2.0; beta 3.3.0.5",
+      "angle": "La file conserve paramètres et destinations du profil d’origine ; la génération d’images ne tourne que si un service en a besoin.",
+      "verification": "API Release :3.2.2.0 publiée le29novembre04:55UTC ; changelog au tag daté28novembre, dates distinguées. MinimumNINA3.2.0.9001. Mot de passe HTTP chiffré dans le profil, clés IFTTT omises des journaux, MQTT/IPv6 corrigés. Autre branche :3.3.0.5 publiée30novembre, minimum3.3.0.1066 ; son changelog qualifie expressément3.3 de BETA pour symboles/fonctions malgré GitHub prerelease=false. Ne pas importer ses fonctions Gmail/Outlook dans la branche3.2. Aucun compte connecté ni message envoyé."
+    },
+    {
+      "id": "sequencer-plus-329013-trigger-lifecycle",
+      "title": "28 novembre 2026 — Sequencer+ 3.29.0.13 : garder les déclencheurs actifs au bon moment",
+      "source": "https://github.com/palmito9/Nina.SequencerPlus/releases/tag/3.29.0.13",
+      "source_date": "2026-11-28",
+      "discovered_at": "2026-12-04",
+      "kind": "actualite",
+      "status": "released-plugin",
+      "version": "3.29.0.13",
+      "angle": "Corriger les déclencheurs encapsulés, les réactions aux conditions non sûres et le suivi après interruption de PassMeridian+.",
+      "verification": "Release datée28novembre18:14UTC, changelog original et README au tag, manifeste lus : minimumNINA3.2.0.9001, MPL-2.0. DIY/Conditional/Safe Trigger transmettent le cycle de vie, respectent les déclencheurs désactivés ; When Becomes Unsafe peut à nouveau interrompre après un épisode bref et attend une seconde entre répétitions. If Timed Out/If Fails et boucles corrigés. Ne pas présenter ces corrections comme validation universelle de sécurité ; aucun retournement ou scénario de panne testé."
+    },
+    {
+      "id": "astro-pm-1810-transit-autofocus",
+      "title": "28 novembre 2026 — Astro PM 1.8.1.0 : choisir de ne pas interrompre un transit par l’autofocus",
+      "source": "https://github.com/Josh-Jones-76/AstroPM.NINA.Plugin/releases/tag/1.8.1.0",
+      "source_date": "2026-11-28",
+      "discovered_at": "2026-12-04",
+      "kind": "actualite",
+      "status": "released-plugin",
+      "version": "1.8.1.0",
+      "angle": "Préserver la continuité d’une courbe de lumière avec une option explicite, en acceptant de surveiller la dérive de mise au point.",
+      "verification": "API release :27novembre23:20UTC, soit28novembre00:20 àParis. Option dans Astro PM desktop Simulator Step1 : ignore les triggers autofocus et l’autofocus post-retournement pendant un bloc de transit ; callout Autofocus off. README au tag et manifeste : NINA≥3.0.0.9001, pluginAGPL-3.0, compte/licence de l’application commerciale séparée requis. README centré sur l’ancienne synchronisation : nouveauté attestée par la release. Ni la limite d’altitude déjà couverte ni les autres options anciennes ne sont annoncées comme nouvelles. Aucun transit mesuré."
+    },
+    {
+      "id": "touch-n-stars-1630-continuum-atlas",
+      "title": "28 novembre 2026 — Touch ’N’ Stars 1.6.4.0 : rétablir les flats sous N.I.N.A. 3.3",
+      "source": "https://github.com/Touch-N-Stars/N.I.N.A-Plugin-for-Touch-N-Stars/releases/tag/1.6.4.0",
+      "source_date": "2026-11-28",
+      "discovered_at": "2026-11-20",
+      "kind": "actualite",
+      "status": "released-plugin-beta-warning-in-readme",
+      "version": "1.6.4.0",
+      "angle": "Poursuivre la piste non publiée : réparation du constructeur SkyFlat et réglage des paramètres PHD2, au-delà de l’atlas de1.6.3.",
+      "verification": "Identité et découverte du candidat du20novembre conservées. API release du28novembre19:07UTC sans corps ; changelog et README_en au tag lus. Sélection du constructeur SkyFlat à l’exécution pour éviter MissingMethodException sous3.3 ; set-algo-param ne rajoute plus0.001, poids100% possible. Statistiques de régions en pleine résolution sur échantillons CFA bruts. Manifeste minimum3.1.2.9001 ; Advanced API/V2 et configuration réseau nécessaires selon README, qui conserve un avertissement bêta. Les fonctions1.6.2 sans date établie ne sont pas attribuées à cette release ; aucun flat testé."
+    },
+    {
+      "id": "lumix-camera-1312-reconnect-transfer",
+      "title": "26 novembre 2026 — LumixCamera 1.3.1.2 : reconnecter sans perdre la session USB",
+      "source": "https://github.com/totoantibes/NinaLumixPlugin/releases/tag/1.3.1.2",
+      "source_date": "2026-11-26",
+      "discovered_at": "2026-12-04",
+      "kind": "actualite",
+      "status": "released-plugin",
+      "version": "1.3.1.2",
+      "angle": "Éviter les sessions fantômes, borner la mémoire des transferts et signaler une image qui n’arrive pas.",
+      "verification": "Release26novembre14:25UTC et README au tag lus ; manifeste minimum déclaré3.2.0.1067 conservé tel quel, MPL-2.0. Reconnexion attend la fin de déconnexion précédente ; tampon dimensionné à la connexion, échec après10s quand un vrai fichier n’arrive pas après son placeholder. Sans carte ou carte pleine au démarrage, repli sauvegarde PC annoncé. Changement Standard/Extended exige redémarrage deNINA ; README dit encore reconnecter, contradiction résolue par note de release explicite. Mode étendu dépend de LUMIX Tether local ; max60s en mode standard. Tests caméra et mémoire cités sont ceux de l’auteur, pas les nôtres."
+    },
+    {
+      "id": "nina-33-development-sequencer-history-hubs",
+      "title": "Ressource de développement — N.I.N.A. 3.3 : historique du séquenceur et regroupement des équipements",
+      "source": "https://github.com/isbeorn/nina/blob/develop/RELEASE_NOTES.md",
+      "source_date": null,
+      "discovered_at": "2026-12-04",
+      "kind": "ressource-a-decouvrir",
+      "status": "development-release-date-unconfirmed",
+      "version": "3.3 development; download nightly #70",
+      "angle": "Suivre les changements documentés sans confondre le fichier develop ou son actualisation avec une sortie stable.",
+      "verification": "Page de téléchargement et ses trois notes effectivement lues :3.2 stable3.2.0.9001, HF1RC2 candidate3.2.1.3002 et nightly#70/3.3.0.1070. Notes develop et HTML nightly décrivent Undo/Redo100modifications, hubs Safety/Switch/Weather, correctifs flats, autofocus et pilotes. Le hub de sécurité n’est sûr que si tous ses membres sont connectés et sûrs ; historique en mémoire, pas sauvegarde permanente. Pas de date de première distribution confirmée de ces fonctions ni de garantie de contenu immuable de l’URLnightly. Pas d’annonce de nouvelle nightly ; développement uniquement, aucun conseil de migration en production."
+    }
+  ],
+  "decision": "off-week",
+  "coverage_notes": "Passe N.I.N.A. complète commencée après l’enregistrement PixInsight, sans réutiliser sa sélection. Contrat/configuration, éditions001–003, soumissions001–003, historique propre et veilles6/20novembre lus ; aucun pending ni veille du jour. Ancrage30octobre : slot27novembre déjà pourvu, 4décembre hors fenêtre ; prochain11décembre. Cœur : téléchargement et trois changelogs lus en HTTP, débutHF1 et3.3 détaillé, fichier develop comparé ; branche stable inchangée et versions expérimentales jamais promues stables. Catalogue officiel complet et commits depuis20novembre inspectés, puis sources originales de plugins indépendantes : Target Scheduler notes et release du dépôt correct tcpalmer/nina.plugin.targetscheduler (toujours5.11.0.0 du5novembre pour3.3, branche3.2 distincte5.9.6.1), Hocus Focus releases4.0.0.21 du16octobre sans notes et guides autofocus/Quick Start actuels, minimum3.2.0.2001 ; pas de nouveauté datée déduite des guides. Releases et documentation originales Observatory Planner, Sequencer+, Ground Station deux branches, Astro PM, Touch ’N’ Stars, Lumix et QSM relues avec manifestes ; admission au catalogue distincte des dates auteur. QSM1.4.4.0 du jour pas encore dans l’arbre catalogue contrôlé. AstroRig1.0.6 du28novembre : release GitHub marquée prerelease alors que catalogue Release, README cibleAPI3.3.0.1069 nightly ; vues d’inventaire et validation documentées, non retenu comme outil stable de production. PlanAstro1.0.0.1 du20novembre est surtout un renommage, pas nouveau moteur de planification ; manifeste et release relus, hors priorité récente. GuidingAnalyzer1.0.0.5 du10novembre et Perihelion1.1.0.18 du6novembre relus, inchangés ; aucun recyclage en actualité récente. Recherche tutoriels/expériences ciblée : Hocus Focus Quick Start lu sans date de publication ; guide Asterism original indique février2026/v3.5.0, pas nouveau tutoriel de décembre ; vidéo Astrocast du23avril repérée mais non visionnée ni retenue comme récente. Les autres candidats anciens non retenus n’ont pas été déclarés revérifiés. Aucun Discord privé, compte cloud, webhook ou identifiant utilisateur consulté ; aucun message envoyé, matériel, autofocus, acquisition ou test logiciel exécuté. Les limites et écarts de version restent à recontrôler au prochain créneau. Aucun déploiement, nouvelle soumission ou Discord aujourd’hui ; généraliste préservée."
+}
