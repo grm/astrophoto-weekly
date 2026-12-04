@@ -1,0 +1,80 @@
+{
+  "series": "photoshop-astro",
+  "checked_at": "2026-12-04",
+  "candidates": [
+    {
+      "id": "adobe-smart-object-stacking-astro-reference",
+      "title": "Moyenne ou médiane : combiner les poses en gardant les calques",
+      "source": "https://helpx.adobe.com/photoshop/desktop/create-manage-layers/create-layer-compositions/create-and-process-image-stacks.html",
+      "source_date": null,
+      "discovered_at": "2026-10-30",
+      "kind": "ressource-a-decouvrir",
+      "status": "documented-resource",
+      "version": null,
+      "angle": "Dossier possible sur le rendu Mean/Median réversible, l’édition des images sources et l’inspection des étoiles ; dépasser la seule distinction avec les vignettes Camera Raw déjà expliquée en 002.",
+      "verification": "Recontrôlé le 4 décembre : documentation Adobe Create and process image stacks et page Image stack rendering modes lues, respectivement actualisées le 28 septembre et le 6 octobre 2026 ; ces dates ne datent pas la sortie de la fonction. Chargement en calques, Auto-Align, objet dynamique, Mean/Median, Statistics, édition des sources et rasterisation irréversible confirmés. Usage astro explicite, sans version minimale établie par ces pages. Mean moyenne chaque canal, Median vise aussi les éléments transitoires ; aucun effacement garanti d’une traînée dans toute série. Le texte d’Ian Norman confirme les échecs possibles d’alignement, et les ressources astro distinguent le ciel mobile du sol. Candidat de dossier conservé, pas nouvelle fonction ni tutoriel récent. Aucun empilement réalisé."
+    },
+    {
+      "id": "starnet-deepsnr-photoshop-105-profile-buffer",
+      "title": "StarNet2 et DeepSNR : garder les profils couleur et les grandes images 16 bits",
+      "source": "https://starnetastro.com/ps-plugins/",
+      "source_date": "2026-10-11",
+      "discovered_at": "2026-11-27",
+      "kind": "ressource-a-decouvrir",
+      "status": "released-catch-up",
+      "version": "1.0.5-0006",
+      "angle": "Rattrapage du 11 octobre : deux corrections utiles aux masters astro étirés, avec une frontière claire entre plugins Photoshop et versions CLI/PixInsight.",
+      "verification": "Recontrôlé le 4 décembre : matrice Photoshop et guide d’installation originaux intégralement lus, toujours StarNet2/DeepSNR 1.0.5 build 0006 du 11 octobre 2026. Corrections ICC et grandes lectures 16 bits inchangées ; aucune nouvelle sortie Photoshop de la quinzaine attestée. Images étirées RGB/gris 8 ou 16 bits uniquement, linéaire et 32 bits exclus. Photoshop ≥26.11.7, installation CCX via Creative Cloud Desktop, ouverture dans Plugins, pas filtres dynamiques. Minimum macOS 14 pour Apple Silicon et 13.4 pour Intel, sous réserve du support par Photoshop ; l’auteur n’a pas testé Photoshop sur un Mac Intel physique. Pas de confusion avec les versions CLI/PixInsight. Aucun plugin installé ou testé."
+    },
+    {
+      "id": "astrotools-122-live-preview-reference",
+      "title": "Astro Tools 1.2.2 : comparer les retouches d’étoiles avant de les appliquer",
+      "source": "https://jakobsahnerphotography.com/astro-tools/changelog",
+      "source_date": null,
+      "discovered_at": "2026-11-27",
+      "kind": "ressource-a-decouvrir",
+      "status": "stable-release-day-unconfirmed-catch-up",
+      "version": "1.2.2",
+      "angle": "Ressource de septembre : aperçu partagé Original/Result/Split et masques inspectables pour les outils stellaires ; les gains de vitesse restent des affirmations de l’auteur.",
+      "verification": "Recontrôlé le 4 décembre par lecture HTTP des pages originales Changelog et Downloads : dernière version toujours 1.2.2, qualifiée stable par l’éditeur et datée de septembre 2026 sans jour confirmé. Live Processing partagé, comparaison Original/Result/Split, Star Reduction, masques inspectables et Milky Way Details documentés. Les améliorations de vitesse et de préservation restent des affirmations de l’auteur, pas des mesures de la rédaction. Photoshop ≥24.2, Windows x64, Mac Intel et Apple Silicon ; licence commerciale ou essai requis. Aucune version 1.2.3 attestée par l’éditeur. Ressource ancienne, non retenue pour remplir une rubrique d’actualité."
+    },
+    {
+      "id": "astropanel-1140-astro-detail-reference",
+      "title": "Astro Panel 11.4.0 : affiner bruit et accentuation sur une copie",
+      "source": "https://astropanel.it/astro-panel-2027-all-in-one-plugin-for-photoshop/",
+      "source_date": "2026-10-15",
+      "discovered_at": "2026-11-27",
+      "kind": "ressource-a-decouvrir",
+      "status": "released-catch-up",
+      "version": "11.4.0",
+      "angle": "Rattrapage du 15 octobre : contrôles Camera Raw dans Astro Detail et transfert des résultats plus explicite, sans vendre ces outils comme une acquisition de nouvelles données.",
+      "verification": "Recontrôlé le 4 décembre : page originale, notes 11.4.0 et conditions de compatibilité lues. Dernière version affichée 11.4.0 du 15 octobre 2026 ; dix réglages Camera Raw dans Astro Detail, copie de travail et résultat rasterisé. L’éditeur annonce Photoshop CC 2022 à 2027 sur Windows, Mac Intel et Apple Silicon, mais les moteurs natifs Fusion sont distribués séparément : compatibilité de chaque combinaison non testée, pas de conseil universel d’installation. Produit commercial, distinct des applications autonomes Fusion Lab et Astro Background Extractor. Les proxies H-alpha/SII/OIII issus du RGB ne sont pas des données narrowband mesurées. Aucun nouveau journal de sortie de la quinzaine corroboré ; manuels inclus payants non consultés."
+    },
+    {
+      "id": "lonelyspeck-2015-manual-alignment-reference",
+      "title": "Quand l’alignement automatique rate les étoiles : revenir aux poses",
+      "source": "https://www.lonelyspeck.com/milky-way-exposure-stacking-with-manual-alignment-in-adobe-photoshop/",
+      "source_date": "2015-11-02",
+      "discovered_at": "2026-11-27",
+      "kind": "ressource-a-decouvrir",
+      "status": "older-resource-video-not-viewed",
+      "version": null,
+      "angle": "Référence historique sur l’empilement des paysages nocturnes et les échecs d’Auto-Align ; les étoiles ne restent pas immobiles parce que le trépied est bien serré.",
+      "verification": "Recontrôlé le 4 décembre : texte original d’Ian Norman intégralement lu, publication 2 novembre 2015 et mise à jour 12 novembre 2018 affichées. Nuages, distorsion et pollution lumineuse peuvent faire échouer Auto-Align sur les étoiles ; le texte décrit des séries réelles et des résultats de l’auteur. La procédure détaillée d’alignement manuel est dans une vidéo non visionnée : aucune étape de cette vidéo ni compatibilité avec Photoshop 28 validée. Référence historique utile pour documenter les limites d’un dossier, pas un nouveau tutoriel."
+    },
+    {
+      "id": "weshoot-20261024-milky-way-layered-workflow",
+      "title": "Voie lactée : séparer empilement et mélange du premier plan",
+      "source": "https://weshootphototours.com/journal/how-to-edit-milky-way-photos",
+      "source_date": "2026-10-24",
+      "discovered_at": "2026-12-04",
+      "kind": "ressource-a-decouvrir",
+      "status": "older-resource-needs-technical-caveats",
+      "version": null,
+      "angle": "Parcours original de Marco Carotenuto entre Lightroom et Photoshop ; pistes sur le contrôle du bruit et les limites au bord de l’horizon, à confronter à la documentation Adobe.",
+      "verification": "Article original lu le 4 décembre : date du 24 octobre 2026, pas nouveauté de la quinzaine. Usage Photoshop explicite pour empilement et mélange ciel/sol. Aucun essai réalisé et version exacte non fournie. L’ordre résumé du débruitage et le conseil de commencer par l’empilement varient dans le texte ; l’affirmation que les étoiles restent au même endroit entre poses ne vaut qu’après recalage ou suivi, pas pour une série brute sur trépied. Les préférences de balance des blancs et les gains annoncés restent ceux de l’auteur. Pas de reprise comme procédure universelle validée."
+    }
+  ],
+  "decision": "insufficient-material",
+  "coverage_notes": "Passe Photoshop astro indépendante et complète, conduite après la recherche et la soumission Siril, sans filtrer une sélection commune. Contrat et configuration lus en premier ; éditions réelles 001/002, soumissions 001/002 concordantes, historique propre, snapshots des 30 octobre, 13 et 27 novembre inspectés. Arbre main recontrôlé avant écriture : aucune édition ni soumission 003, aucune veille du 4 décembre. Date Europe/Paris : 4 décembre 2026 ; first_publication 6 novembre, slot courant 4 décembre, publication autorisée du 4 au 10 si la qualité le justifie. Numéro potentiel 003 non consommé. Recherche prioritaire du 20 novembre au 4 décembre, puis relecture séparée des ressources anciennes. Notes officielles Photoshop toujours 28.0 de novembre et Camera Raw 19.0 de novembre, sans nouveau premier jour de distribution confirmé ; Denoise non-RAW/filtre et correctifs Load Files into Stack/Bridge déjà couverts en 002, non recyclés. Guide Enhance et prérequis Camera Raw 19.0 relus : Denoise sur TIFF et filtre confirmé, Amount=0 conserve la réduction chromatique, non-RAW non combinable avec Raw Details/Super Resolution dans la même passe. La page Fixed issues s’arrête encore à août 2026, pas de conclusion sur l’absence de bugs en 19.0. Fonctions créatives génériques de Photoshop 28 sans usage astro documenté exclues ; Relight, Recompose, ajout de ciel et remplissage ne sont pas assimilés à du débruitage fidèle. Sources originales des plugins recherchées séparément : RC Astro reste 2.6.11 du 6 novembre, licences proxy déjà couvertes, pas de nouvel algorithme Photoshop attesté. StarNet/DeepSNR, Astro Tools, Astro Panel recontrôlés comme détaillé dans les candidats. Art Panel Pro reste V3.2 de septembre 2026, Photoshop ≥24.7 et licence commerciale ; Astro Match combine notamment focales différentes, ciel suivi et H-alpha, donc composite à déclarer, pas simple débruitage. ProDigital Astronomy Tools reste v1_6_2 sans date de nouvelle sortie attestée, actions payantes pour Photoshop, pas Elements. Recherche originale de méthodes : documentation Adobe des objets dynamiques/Statistics et modes Mean/Median lue, ainsi que Photomerge, actualisée le 23 février 2026 sans preuve d’introduction récente. Les limites des étoiles mobiles et du premier plan sont vérifiées dans les textes d’auteurs ; aucun panorama calculé. Guides AstroBackyard relus, dernière actualisation affichée 5 octobre ; masques Jez Hughes relus, exemple CC 2017 déjà couvert en 001. Index Dylan Knight lu intégralement : résumés d’empilement, masquage, couleur et panorama sans dates confirmées, l’auteur qualifie un flux d’ancien ; vidéos non visionnées, détails non extrapolés. Texte Lonely Speck accessible et lu, vidéo non visionnée ; une autre URL de tutoriel vidéo historique essayée est inaccessible. Guide original WeShoot lu, ancien et présentant des limites techniques décrites dans le candidat. Nouveau lead de recherche NightScape Lab contrôlé sur le site et l’index Guides : le résultat indexé décrit un panneau Photoshop à venir, mais le site actuel décrit une application autonome disponible et un plugin Lightroom Classic, pas une nouvelle extension Photoshop ; aucune date de sortie/version exploitable ni nouveauté Photoshop déduite de ce résultat périmé. Index daté du 4 novembre et guides d’août/novembre, hors quinzaine. Les cours premium et les espaces privés n’ont pas été consultés. Aucun logiciel, plugin, image ou performance testé. Aucune sortie ou nouveau tutoriel astro suffisamment récent et corroboré, ni dossier assez mûr pour justifier de remplir ce créneau avec les ressources déjà en réserve : pas d’édition Photoshop aujourd’hui. Conservation des candidats à recontrôler ; cette décision n’empêche pas Siril de paraître. Exactement une veille immuable créée, aucun déploiement, soumission ou envoi Discord Photoshop."
+}
