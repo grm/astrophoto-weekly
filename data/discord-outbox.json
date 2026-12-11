@@ -122,7 +122,9 @@
     {
       "series": "nina",
       "slug": "004",
-      "status": "sending"
+      "status": "sent",
+      "message_id": "1580928662985900143",
+      "channel_id": "1580928662985900143"
     }
   ]
 }
