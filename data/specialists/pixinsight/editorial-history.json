@@ -1,5 +1,5 @@
 {
-  "last_issue": 3,
+  "last_issue": 4,
   "topics": {
     "pixinsight-196-build1713-announcement": {
       "issue": 1,
@@ -88,6 +88,30 @@
       "version": null,
       "source": "https://pixinsight.net/dev/index.php?articles/about-the-graxpert-process.33/",
       "angle": "Communiqué du 22 novembre et confirmation auteur : retrait du processus, autonomie de GraXpert et VariableStarsObserver non affectés ; jour effectif non confirmé."
+    },
+    "pixinsight-196-1723-blink-star-extraction": {
+      "issue": 4,
+      "date": "2026-12-11",
+      "status": "released",
+      "version": "1.9.6 build 1723; MLStarExtraction model 233",
+      "source": "https://pixinsight.net/dev/index.php?articles/pixinsight-1-9-6-build-1723-released.35/",
+      "angle": "8 décembre : revue des poses avec Blink et première extraction stellaire native ; installation manuelle, qualité annoncée attribuée à l’équipe."
+    },
+    "rcastro-270-model-integrity": {
+      "issue": 4,
+      "date": "2026-12-11",
+      "status": "released",
+      "version": "2.7.0",
+      "source": "https://www.rc-astro.com/version-history/",
+      "angle": "8 décembre : contrôle d’intégrité des modèles téléchargés et identité anonymisée, maintenance commerciale distincte d’un nouveau modèle."
+    },
+    "crinconlab-views-propagator-100": {
+      "issue": 4,
+      "date": "2026-12-11",
+      "status": "released",
+      "version": "1.0.0",
+      "source": "https://github.com/crinconlab/pixinsight-scripts/blob/main/docs/releases/2026.11.29/RELEASE_NOTES.txt",
+      "angle": "29 novembre : recopier les rectangles d’aperçu, sans transférer les pixels ; dimensions, recalage et perte des retouches au remplacement."
     }
   }
 }

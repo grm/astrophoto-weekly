@@ -111,6 +111,11 @@
       "status": "sent",
       "message_id": "1578415284887486658",
       "channel_id": "1578415284887486658"
+    },
+    {
+      "series": "pixinsight",
+      "slug": "004",
+      "status": "pending"
     }
   ]
 }
