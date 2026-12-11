@@ -1,5 +1,5 @@
 {
-  "last_issue": 3,
+  "last_issue": 4,
   "topics": {
     "nina-32hf1rc2-acquisition-branch-review": {
       "issue": 1,
@@ -80,6 +80,30 @@
       "version": "1.1.1.0",
       "source": "https://github.com/nikunj3685/nina-observatory-planner/releases/tag/1.1.1.0",
       "angle": "17 novembre : toit laissé ouvert sur échec de parcage, autres actions 4 End pouvant continuer ; moniteur déconnecté et limites du mode dôme explicités."
+    },
+    "qsm-1442-past-night-signal-weight": {
+      "issue": 4,
+      "date": "2026-12-11",
+      "status": "released-plugin-nightly-required",
+      "version": "1.4.4.2",
+      "source": "https://github.com/astropuzzo/QualitySessionMeter/releases/tag/1.4.4.2",
+      "angle": "6 décembre : revue de nuit complète et poids de signal ; compatibilité nightly, seuils adaptables et fonctions du 4 décembre distinguées."
+    },
+    "observatory-planner-1200-clock-window-horizon": {
+      "issue": 4,
+      "date": "2026-12-11",
+      "status": "released-plugin",
+      "version": "1.2.0.0",
+      "source": "https://github.com/nikunj3685/nina-observatory-planner/releases/tag/1.2.0.0",
+      "angle": "3 décembre : comparer les fenêtres par heure, rééditer les anciennes limites ; horizon visible non utilisé pour choisir les cibles."
+    },
+    "ground-station-3220-profile-queue": {
+      "issue": 4,
+      "date": "2026-12-11",
+      "status": "released-plugin",
+      "version": "3.2.2.0",
+      "source": "https://github.com/daleghent/nina-ground-station/releases/tag/3.2.2.0",
+      "angle": "29 novembre : destination du profil d’origine conservée dans la file, génération conditionnelle des aperçus ; date du changelog distinguée."
     }
   }
 }
