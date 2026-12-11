@@ -1,0 +1,56 @@
+{
+  "series": "siril",
+  "checked_at": "2026-12-11",
+  "candidates": [
+    {
+      "id": "rcastro-270-cli-model-integrity",
+      "title": "8 décembre 2026 — RC Astro 2.7.0 vérifie les modèles avant leur utilisation",
+      "source": "https://www.rc-astro.com/version-history/",
+      "source_date": "2026-12-08",
+      "discovered_at": "2026-12-11",
+      "kind": "actualite",
+      "status": "released-commercial-tools",
+      "version": "2.7.0",
+      "angle": "Pour les scripts Siril appelant la CLI RC Astro : détecter un modèle téléchargé corrompu et demander son nouveau téléchargement, sans annoncer un nouvel algorithme.",
+      "verification": "Historique original intégralement lu : 2.7.0 du 8 décembre couvre CLI, PixInsight et Photoshop ; contrôle des modèles avant utilisation, choix d’identité anonymisée du compte et maintenance. Page Siril RC-Astro tools available in Siril relue : trois scripts appellent le programme autonome, licences commerciales requises. Ne pas attribuer à Siril les seuls changements de conformité PixInsight. Aucun nouveau modèle annoncé, aucun essai effectué."
+    },
+    {
+      "id": "siril-catalog-installer-224-dr4-compatibility",
+      "title": "Catalogue astrométrique : vérifier le prérequis avant de remplacer son extrait Gaia",
+      "source": "https://gitlab.com/free-astro/siril-scripts/-/commit/3a7d8ea4b52c54617e16fd9f3cf42663da30d697",
+      "source_date": null,
+      "discovered_at": "2026-12-11",
+      "kind": "ressource-a-decouvrir",
+      "status": "source-change-host-compatibility-unconfirmed",
+      "version": "Catalog Installer 2.2.4",
+      "angle": "Le script d’installation pointe vers un extrait astrométrique Gaia DR4 ; distinguer ce catalogue du catalogue de spectres SPCC et vérifier le lecteur du cœur.",
+      "verification": "Diff du 7 décembre et source actuelle lus : VERSION=2.2.4, changement du record Zenodo et du nom du fichier astrométrique vers dr4 ; SPCC_RECORD inchangé. En-tête conserve 2.2.2, ne pas s’y fier seul. ChangeLog du cœur master lu : support des catalogues DR4 annoncé dans la section siril-1.4.6 sans date, et évolutions spectrales en 1.5.0 également sans date. API Releases et site restent à 1.4.5 stable du 28 octobre. La date de commit n’est pas une sortie de Siril ou du script ; compatibilité effective du nouveau catalogue avec 1.4.5 non établie, aucune invitation à écraser un catalogue fonctionnel. Pas de téléchargement de données ni de résolution effectués."
+    },
+    {
+      "id": "astrofieldnotes-siril-local-catalog-setup",
+      "title": "Ressource — Vérifier le catalogue local après une réinstallation de Siril",
+      "source": "https://www.astrofieldnotes.com/guides/set-up-siril/",
+      "source_date": null,
+      "discovered_at": "2026-12-11",
+      "kind": "retour-documente",
+      "status": "documented-resource-publication-day-unconfirmed",
+      "version": "Siril 1.4.5 on Windows",
+      "angle": "Retour original de Bear Glenn : configuration d’un atelier Siril/GraXpert/GIMP et contrôle du chemin du catalogue après réinstallation.",
+      "verification": "Guide original intégralement lu : versions et procédure Windows identifiées, point de contrôle dans Astrometry et limites explicites. Le temps de résolution inférieur à une seconde et les délais de téléchargement sont les observations de l’auteur, pas un benchmark reproductible garanti. Le guide vise l’ancien fichier astrométrique Gaia DR3 et ne valide pas le nouveau DR4. Date de première publication non confirmée dans le texte ; l’indexation récente ne suffit pas à en faire un tutoriel nouveau. Aucun logiciel lancé."
+    },
+    {
+      "id": "rolandet-osc-low-disk-development-resource",
+      "title": "Empilement multi-nuit : le mode économe en disque reste à suivre en développement",
+      "source": "https://github.com/rolandet/siril-scripts/blob/main/CHANGELOG.md",
+      "source_date": null,
+      "discovered_at": "2026-11-13",
+      "kind": "ressource-a-decouvrir",
+      "status": "development-unreleased",
+      "version": "3.0.2 development",
+      "angle": "Préserver la reprise tout en nettoyant les intermédiaires ; ne pas annoncer une release à partir du changelog Unreleased.",
+      "verification": "CHANGELOG original recontrôlé : ajout Discard Failed/Cancelled Run, estimation d’espace, reprise et protections toujours dans Unreleased. Identité de la piste précédente conservée. Pas de première sortie datée établie ni de nouvelle validation de licence ; aucune recommandation d’installation ni opération sur des images."
+    }
+  ],
+  "decision": "off-week",
+  "coverage_notes": "Passe Siril ciblée menée intégralement avant Photoshop astro. Contrat/configuration relus d’abord, archives réelles 001–003, soumissions correspondantes, historique propre et veilles du 30 octobre, 13 et 27 novembre inspectés ; aucune soumission en attente ni snapshot du 11 décembre. Date Europe/Paris : 11 décembre 2026 ; ancrage 6 novembre, slot courant 4 décembre, fenêtre ordinaire terminée le 10 ; prochaine ouverture le 18 décembre. Siril 003 du 4 décembre a déjà traité Halo Swatter et Umbra : page originale Halo Swatter et README Umbra relus, pas de mise à jour matérielle retenue. Site officiel, index tutoriels, API Releases et ChangeLog master lus : stable toujours 1.4.5 du 28 octobre ; 1.4.6 et 1.5.0 sans date de sortie, non recommandées comme stables. Premier appel API à un ancien identifiant de projet a échoué ; lecture réussie par free-astro/siril. Actualité du 6 décembre en mémoire de Jean-Philippe Cazard repérée, pas transformée en nouveauté technique. API des commits du dépôt officiel siril-scripts depuis le 27 novembre, arbre processing et diff du seul changement postérieur au 4 décembre lus ; entrée au catalogue distincte d’une première distribution. Catalog Installer détaillé parmi les candidats. Code actuel AMSP 2.0.17, GraXpert-AI 2.1.1, Naztronomy-Mono 1.0.1 et Blink Comparator 1.3.4 recontrôlés, aucun nouveau numéro daté établi. L’ancien snapshot attribuait à AMSP un minimum 1.4.0 que le code n’établit pas explicitement : ne pas reprendre cette affirmation. Guide original Svenesis ImageMono Train 1.8.3 recontrôlé, Siril 1.4 et sirilpy 1.0, biais appliqué seulement sans dark, pas de nouvelle sortie attestée. Notes RC Astro et page d’intégration Siril lues indépendamment des autres newsletters ; CLI StarNet/DeepSNR recontrôlée, versions 2.6.2/1.3.2 du 19 septembre distinctes des modules PixInsight. Guides officiels mosaïques, Python debug et asteroid hunting récupérés et relus : méthodes utiles, dates non confirmées, pas de nouveaux tutoriels déduits des badges. Recherche ciblée nouveautés, calibration, mosaïques, automatisation, tutoriels et expériences sur les quatorze jours précédents ; nouvelle piste AstroFieldNotes remontée au guide original, limites et absence de date consignées. Aucun logiciel, script, image ou benchmark testé ; aucune vidéo ni discussion privée consultée. Exactement une veille immuable, aucune soumission, modification de contenu final, déploiement ou livraison Discord. L’historique généraliste et les autres séries ne servent pas de liste d’exclusion."
+}
