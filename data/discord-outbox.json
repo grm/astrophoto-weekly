@@ -115,7 +115,9 @@
     {
       "series": "pixinsight",
       "slug": "004",
-      "status": "sending"
+      "status": "sent",
+      "message_id": "1580928006137053245",
+      "channel_id": "1580928006137053245"
     }
   ]
 }
