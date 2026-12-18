@@ -1,5 +1,5 @@
 {
-  "last_issue": 13,
+  "last_issue": 14,
   "topics": {
     "blurxterminator-ml5": {
       "issue": 1,
@@ -1000,6 +1000,102 @@
       "version": null,
       "source": "https://www.astronomy.com/observing/the-sky-today-friday-november-27-2026/",
       "angle": "Perihelion and evening moon-free window"
+    },
+    "siril-146-gaia-dr4": {
+      "issue": 14,
+      "date": "2026-12-17",
+      "status": "stable",
+      "version": "1.4.6",
+      "source": "https://siril.org/fr/download/2026-12-17-siril-1-4-6/",
+      "angle": "Gaia DR4 support, offline catalog storage and GPU scripting improvements"
+    },
+    "pixinsight-196-1723-blink-neural-star-extraction": {
+      "issue": 14,
+      "date": "2026-12-08",
+      "status": "released; later build 1725 announced",
+      "version": "1.9.6 build 1723",
+      "source": "https://pixinsight.net/dev/index.php?articles%2Fpixinsight-1-9-6-build-1723-released.35%2F=",
+      "angle": "Rebuilt Blink, native neural star extraction, multi-GPU and DR4"
+    },
+    "mlastro-sunflower-dec13-prototype": {
+      "issue": 14,
+      "date": "2026-12-13",
+      "status": "prototype demonstration; preorder planned",
+      "version": null,
+      "source": "https://mlastro.com/product/mlastro-sunflower/",
+      "angle": "Autonomous solar finding, guiding and polar alignment concept"
+    },
+    "setiastrosuitepro-23-cosmic-clarity-5": {
+      "issue": 14,
+      "date": "2026-12-16",
+      "status": "released; optional proprietary AI5; dust tool beta",
+      "version": "2.3.0 / 2.3.1",
+      "source": "https://github.com/setiastro/setiastrosuitepro/releases",
+      "angle": "New optional AI models and improved Blink and planetary stacking"
+    },
+    "dspx-beta40-42-variants": {
+      "issue": 14,
+      "date": "2026-12-18",
+      "status": "public beta",
+      "version": "1.0 beta 40–42",
+      "source": "https://www.deepskycolors.com/astro/docs/tools/DSPX/main/release-notes.html",
+      "angle": "Independent GPU processing suite and branching treatment history"
+    },
+    "kstars-386-guiding-scheduler": {
+      "issue": 14,
+      "date": "2026-12-01",
+      "status": "stable",
+      "version": "3.8.6",
+      "source": "https://knro.blogspot.com/2026/12/kstars-386-released.html?m=0",
+      "angle": "Local multi-star search and acquisition sequence recovery in published release"
+    },
+    "sharpcap-42-15459-post-beta": {
+      "issue": 14,
+      "date": "2026-12-13",
+      "status": "beta testing ended; released",
+      "version": "4.2.15459.0",
+      "source": "https://www.sharpcap.co.uk/sharpcap/sharpcap-downloads/sharpcap-4-2-beta",
+      "angle": "Transition from release candidate to usable release; parallel 4.1 installation"
+    },
+    "asiair-31-tilt-measurements-dec4": {
+      "issue": 14,
+      "date": "2026-12-04",
+      "status": "vendor clarification; stable release November 23",
+      "version": "3.1",
+      "source": "https://bbs.zwoastro.com/d/27497-asiair-v31-has-been-released/43",
+      "angle": "Changed star measurement means old and new tilt figures are not directly comparable"
+    },
+    "wavefrontrestore-community-beta-dec16": {
+      "issue": 14,
+      "date": "2026-12-16",
+      "status": "invitation-only beta",
+      "version": null,
+      "source": "https://www.cloudynights.com/forums/topic/1017568-introducing-the-wavefrontrestore-beta-correct-deblur-and-enhance-your-images-bound-by-physics/",
+      "angle": "Blind spatially varying deconvolution and known limitations"
+    },
+    "apod-ravagnin-solar-filaments-dec15": {
+      "issue": 14,
+      "date": "2026-12-15",
+      "status": "image published; acquired May 2026",
+      "version": null,
+      "source": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/",
+      "angle": "Twelve-day hydrogen-alpha composite illustrating differential rotation"
+    },
+    "moon-pleiades-occultation-dec21-2026": {
+      "issue": 14,
+      "date": "2026-12-21",
+      "status": "predicted; location dependent",
+      "version": null,
+      "source": "https://alpo-astronomy.org/Calendar",
+      "angle": "Lunar occultation imaging and exposure contrast"
+    },
+    "qhy-chatcosmos-dec2026": {
+      "issue": 14,
+      "date": "2026-12-04",
+      "status": "vendor announcement; full source and numbered stable release not verified",
+      "version": null,
+      "source": "https://www.qhyccd.cn/chatcosmos/",
+      "angle": "Linux ARM acquisition with conversational agent and manual mode"
     }
   }
 }
