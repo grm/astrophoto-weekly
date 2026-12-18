@@ -129,7 +129,9 @@
     {
       "series": "siril",
       "slug": "004",
-      "status": "sending"
+      "status": "sent",
+      "message_id": "1583490528073220146",
+      "channel_id": "1583490528073220146"
     }
   ]
 }
