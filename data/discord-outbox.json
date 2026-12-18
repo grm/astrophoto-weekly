@@ -143,7 +143,9 @@
     {
       "series": "general",
       "slug": "014",
-      "status": "sending"
+      "status": "sent",
+      "message_id": "1583532280910184691",
+      "channel_id": "1546851276103614514"
     }
   ]
 }
