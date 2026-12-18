@@ -132,6 +132,11 @@
       "status": "sent",
       "message_id": "1583490528073220146",
       "channel_id": "1583490528073220146"
+    },
+    {
+      "series": "photoshop-astro",
+      "slug": "003",
+      "status": "pending"
     }
   ]
 }

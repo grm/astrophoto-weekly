@@ -1,5 +1,5 @@
 {
-  "last_issue": 2,
+  "last_issue": 3,
   "topics": {
     "rcastro-2610-photoshop-hdr-clipping": {
       "issue": 1,
@@ -48,6 +48,22 @@
       "version": "28.0",
       "source": "https://helpx.adobe.com/photoshop/desktop/whats-new/photoshop-on-desktop-release-notes.html",
       "angle": "Correctifs Windows non anglophone Load Files into Stack et Mac RAW avec Denoise via Bridge ; préparation astro distincte des groupes de vignettes Camera Raw."
+    },
+    "rcastro-270-photoshop-model-integrity": {
+      "issue": 3,
+      "date": "2026-12-18",
+      "status": "released-commercial-tools",
+      "version": "2.7.0",
+      "source": "https://www.rc-astro.com/version-history/",
+      "angle": "8 décembre : vérification des modèles téléchargés pour les extensions Photoshop ; pas de nouveau modèle ni transposition des changements PixInsight."
+    },
+    "astrocooker-1190-nightscape-layer-workflow": {
+      "issue": 3,
+      "date": "2026-12-18",
+      "status": "documented-resource-release-day-unconfirmed",
+      "version": "1.19.0",
+      "source": "https://www.thenightmap.com/guides/astrocooker-manual",
+      "angle": "Ressource non datée : calques des paysages nocturnes, programme autonome RC Astro facultatif, recalcul Rebuild Finishing et remplacement du masque High Pass ; limite des données non linéaires."
     }
   }
 }
