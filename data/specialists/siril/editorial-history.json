@@ -1,5 +1,5 @@
 {
-  "last_issue": 3,
+  "last_issue": 4,
   "topics": {
     "siril-145-stacking-python-maintenance": {
       "issue": 1,
@@ -64,6 +64,22 @@
       "version": "0.27.1",
       "source": "https://gitlab.com/Kishanhpatel/umbra-isochromatic-stretch/-/blob/main/README.md",
       "angle": "Dossier large bande linéaire : réglages Balanced/Isochromatic, exclusions dual-band/SHO/HOO, aperçu et limites ; pas de sortie datée déduite d’un commit."
+    },
+    "siril-146-drizzle-python-catalog-compatibility": {
+      "issue": 4,
+      "date": "2026-12-18",
+      "status": "stable",
+      "version": "1.4.6",
+      "source": "https://siril.org/download/2026-12-17-siril-1-4-6/",
+      "angle": "17 décembre : contributions drizzle et statistiques d’empilement corrigées, scripts Python débloqués ; DR3 conservé et Catalog Installer adapté à l’hôte."
+    },
+    "rcastro-270-cli-model-integrity": {
+      "issue": 4,
+      "date": "2026-12-18",
+      "status": "released-commercial-tools",
+      "version": "2.7.0",
+      "source": "https://www.rc-astro.com/version-history/",
+      "angle": "8 décembre : vérification des modèles avant utilisation dans la CLI appelée par Siril, sans nouveau modèle ni gratuité des licences."
     }
   }
 }
