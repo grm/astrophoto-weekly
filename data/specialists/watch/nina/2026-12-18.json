@@ -1,0 +1,104 @@
+{
+  "series": "nina",
+  "checked_at": "2026-12-18",
+  "candidates": [
+    {
+      "id": "multi-filter-sky-flats-0121-twilight-runs",
+      "title": "16 et 17 décembre 2026 — Multi-Filter Sky Flats : attendre la bonne luminosité pour chaque filtre",
+      "source": "https://github.com/jewzaam-labs/nina-multi-filter-sky-flats/blob/0.1.22.0/docs/background/validation.md",
+      "source_date": "2026-12-17",
+      "discovered_at": "2026-12-18",
+      "kind": "retour-documente",
+      "status": "early-author-release-documented-runs",
+      "version": "0.1.21.0; 0.1.22.0",
+      "angle": "Ce plugin gratuit enchaîne les flats sur le ciel, filtre par filtre. Un retour de l’auteur explique pourquoi démarrer trop tôt peut arrêter une série après deux flats, puis documente le correctif sur deux séances.",
+      "verification": "Notes de release, changelog et guide au tag 0.1.22.0 lus ; sections des essais réels des 11, 12, 16 et 17 décembre examinées. La version 0.1.21.0 attend que l’image de contrôle atteigne la cible de l’histogramme avant de lancer Sky Flat (instruction de flats sur le ciel de N.I.N.A.). L’auteur rapporte 15 flats sur 15 pour chacun des sept filtres le soir du 16 et le matin du 17, sur un seul ensemble optique ; ce résultat ne démontre ni une réussite universelle ni la qualité de calibration finale. Les notes anciennes sur le modèle de ciel sont explicitement des documents de conception et ne décrivent plus le fonctionnement actuel. 0.1.22.0 publiée le 17 décembre à 16:27 UTC : liens de documentation seulement, aucun changement de comportement. Admission catalogue le 18 décembre à Paris, distincte de la sortie auteur. Minimum N.I.N.A. 3.2.0.9001, Apache-2.0. Pointage, arrêt du suivi et limites solaires restent à configurer dans N.I.N.A. ; guide : Loop for iterations à 1 et Loop until Sun Altitude. Aucun essai effectué ici."
+    },
+    {
+      "id": "sequencer-plus-329013-trigger-lifecycle",
+      "title": "17 décembre 2026 — Sequencer+ 4.0.0.2 : corriger une migration qui empêchait les actions de sécurité de démarrer",
+      "source": "https://github.com/palmito9/Nina.SequencerPlus/releases/tag/4.0.0.2",
+      "source_date": "2026-12-17",
+      "discovered_at": "2026-12-04",
+      "kind": "actualite",
+      "status": "released-plugin-nina-33-nightly-only",
+      "version": "4.0.0.2",
+      "angle": "Suivre le candidat Sequencer+ avec un nouvel angle : la migration depuis la génération 3 pouvait provoquer un plantage avant le parcage ou la fermeture configurés par l’utilisateur.",
+      "verification": "Identité de la piste non publiée du 4 décembre conservée. Release originale du 17 décembre à 14:11 UTC, changelog release/nightly-3.3 et manifeste 4.0.0.2 lus. Cas précis : ancien When Becomes Unsafe déjà déclenché avant sauvegarde, converti en Trigger On Unsafe (déclencheur lorsque le moniteur signale un état non sûr) ; plantage avant l’exécution des instructions, correction du chargement. Minimum N.I.N.A. 3.3.0.1069 : application hôte en nightly, même si GitHub indique prerelease=false pour le plugin. Sequencer+ 4 apporte des instructions et conditions au séquenceur avancé, sous MPL-2.0 ; il ne fonctionne pas sous 3.2, et Sequencer+ 3 ne fonctionne pas sous 3.3. Conserver des copies séparées : les fichiers enregistrés après conversion ne sont plus lisibles correctement par la génération 3 ; profils et dossier de plugins sont partagés. Page auteur accessible seulement comme coquille JavaScript en HTTP, documentation fonctionnelle détaillée non lue sur ce site ; changelog original utilisé. Aucun scénario de panne testé, aucune garantie de sécurité générale."
+    },
+    {
+      "id": "tppa-2290-refraction-timestamps",
+      "title": "13 décembre 2026 — Three Point Polar Alignment 2.2.9.0 : corriger les mesures de mise en station",
+      "source": "https://github.com/isbeorn/nina.plugin.polaralignment/releases/tag/2.2.9.0",
+      "source_date": "2026-12-13",
+      "discovered_at": "2026-12-18",
+      "kind": "actualite",
+      "status": "released-plugin",
+      "version": "2.2.9.0",
+      "angle": "Le plugin de mise en station par trois résolutions astrométriques corrige les données de réfraction et l’heure associée aux images ; utile quand la résolution prend un temps variable.",
+      "verification": "Release publiée le 13 décembre à 11:23 UTC, section 2.2.9.0 du changelog et manifeste officiel lus. Humidité convertie de pourcentage en fraction, horodatage figé au milieu de l’exposition plutôt qu’à la fin de la résolution astrométrique ; rejet des trois mesures dupliquées ou colinéaires plutôt qu’un axe nul erroné. Correctif de démarrage du suivi pour Start from current position (départ de la position actuelle) en mode automatique. Les corrections UPAS concernent un système d’ajustement pris en charge, pas toutes les montures. Minimum N.I.N.A. 3.1.2.9001, MPL-2.0 ; coordonnées de site justes et résolution astrométrique opérationnelle requises. Corriger la mise en station manuellement en altitude/azimut reste distinct d’un ajustement motorisé. Aucun gain chiffré de précision revendiqué ni mesure réalisée ici. Sujet différent du plugin Two Point Polar Alignment publié en 003."
+    },
+    {
+      "id": "livestack-1160-calibration-binning-colour",
+      "title": "17 décembre 2026 — Livestack 1.1.6.0 : choisir les masters selon le binning et préserver les couleurs",
+      "source": "https://github.com/isbeorn/nina.plugin.livestack/releases/tag/1.1.6.0",
+      "source_date": "2026-12-17",
+      "discovered_at": "2026-12-18",
+      "kind": "actualite",
+      "status": "released-plugin",
+      "version": "1.1.6.0",
+      "angle": "Le plugin d’empilement en direct tient compte du regroupement des pixels pour sélectionner les images de calibration et corrige le traitement des pixels chauds des caméras couleur.",
+      "verification": "API release du 17 décembre à 22:42 UTC (23:42 à Paris), changelog 1.1.6.0 et description du manifeste lus. Sélection des masters bias/dark/flat selon le binning, avec option Ignore ; comparaison des pixels chauds uniquement avec les voisins de même couleur. Aperçu des canaux faibles corrigé à partir de la pile en virgule flottante. Réduction des pointes CPU annoncée par l’auteur, sans mesure indépendante ni promesse de vitesse ici. Minimum N.I.N.A. 3.2.0.9001, MPL-2.0 ; mémoire et dossier de travail nécessaires, masters facultatifs selon l’usage. Ne pas confondre l’aperçu en direct et une garantie de qualité d’un traitement final."
+    },
+    {
+      "id": "lumix-camera-1312-reconnect-transfer",
+      "title": "11 décembre 2026 — LumixCamera 1.3.1.3 : poursuivre la session quand la carte se remplit",
+      "source": "https://github.com/totoantibes/NinaLumixPlugin/releases/tag/1.3.1.3",
+      "source_date": "2026-12-11",
+      "discovered_at": "2026-12-04",
+      "kind": "actualite",
+      "status": "released-plugin",
+      "version": "1.3.1.3",
+      "angle": "Actualiser la piste non publiée sur le pilote USB pour boîtiers Lumix : détecter une carte devenue pleine pendant la séance et éviter de télécharger un dossier annoncé comme une image.",
+      "verification": "Release auteur du 11 décembre à 12:58 UTC, README au tag et manifeste actuel lus. Capacité relue toutes les dix poses puis à chaque pose sous cinquante images restantes ; repli vers le PC quand la carte est pleine, notification et journal, réglage d’origine conservé. Après libération de la carte, redémarrage N.I.N.A. nécessaire pour y écrire à nouveau. Dossiers et films exclus du transfert ; les essais caméra et l’analyse du blocage sont ceux de l’auteur. Minimum déclaré 3.2.0.1067 recopié sans le transformer en 3.3 ; MPL-2.0. Mode standard limité à 60 s ; mode Extended (fonctions étendues) dépend de LUMIX Tether installé localement et fermé. Le changement de mode exige un redémarrage selon le manifeste et les releases, malgré le README qui dit encore reconnecter. Appels API initiaux du dépôt en HTTP 503 puis lecture au tag réussie ; pas de test caméra."
+    },
+    {
+      "id": "mosaic-planner-bridge-0211-import-camera-angle",
+      "title": "9 décembre 2026 — Mosaic Planner Bridge 0.2.11 : retrouver ses projets et vérifier l’angle de la caméra",
+      "source": "https://github.com/dgsgc/astro-target-planner/releases/tag/nina-v0.2.11",
+      "source_date": "2026-12-09",
+      "discovered_at": "2026-12-18",
+      "kind": "actualite",
+      "status": "released-plugin",
+      "version": "0.2.11",
+      "angle": "Ce plugin relie le planificateur Astro Target Planner à Target Scheduler, le gestionnaire de projets d’acquisition de N.I.N.A. Il peut relire les projets existants et comparer l’orientation prévue à celle de la caméra.",
+      "verification": "Release originale du 9 décembre à 22:28 UTC lue intégralement, manifeste officiel 0.2.11.0 contrôlé ; README du projet examiné dans ses sections d’envoi N.I.N.A. et dépendances. Import → From N.I.N.A. (import des projets existants) lit sans modifier Target Scheduler ; les mosaïques en grille régulière peuvent redevenir une seule cible de mosaïque, avec plans et progression. Read camera angle (lecture de l’orientation de la caméra) utilise le rotateur ou résout une image déjà acquise, sans mouvement ni nouvelle exposition ; avertissement si écart supérieur à 3°. Minimum N.I.N.A. 3.2.0.9001 et Target Scheduler 5.9, bases 23 à 28 ; ne pas imposer la branche 5.11 réservée à la nightly 3.3. MIT, activation et appairage du navigateur requis ; ajout de projets avec sauvegarde préalable, pas de réécriture des projets existants. Essais de l’auteur sous simulateurs seulement, pas essais matériels de notre part. Les nouveautés du logiciel compagnon ASIAIR sont hors de cet angle."
+    },
+    {
+      "id": "planastro-1200-remote-control",
+      "title": "14 décembre 2026 — PlanAstro 1.2.0.0 : piloter une session depuis le téléphone, avec des limites à connaître",
+      "source": "https://github.com/PlanAstro/nina-plugin-planastro/releases/tag/v1.2.0.0",
+      "source_date": "2026-12-14",
+      "discovered_at": "2026-12-18",
+      "kind": "actualite",
+      "status": "author-release-not-yet-in-checked-catalog",
+      "version": "1.2.0.0",
+      "angle": "Le plugin qui relie N.I.N.A. au service PlanAstro ajoute la commande à distance à N.I.N.A. Live Monitoring (suivi de la séance). Un utilisateur qui souhaite seulement observer peut désactiver la commande.",
+      "verification": "Release publiée le 14 décembre à 03:15 UTC, notes complètes, changelog, README et manifeste joint à la release lus. Le changelog porte le 10 décembre : date de notes distinguée de la publication GitHub. Minimum 3.1.2.9001, plugin MIT ; service/compte PlanAstro et appairage requis, tarification du service non vérifiée donc aucune gratuité promise. Catalogue contrôlé encore en 1.1.0.0, qui est en lecture seule : ne pas attribuer les commandes à la version installable du catalogue. Release 1.2.0.0 et manifeste actuel indiquent Allow control from PlanAstro activé par défaut ; anciennes lignes automatiques de PR mentionnant off by default ne décrivent pas l’état final annoncé. Start saute la checklist de démarrage ; Pause attend l’enregistrement de la pose puis arrête, Resume reprend à la première instruction inachevée. Refus de changements d’équipement pendant une séquence, confirmations dans l’app et délais de commande documentés ; ne pas en déduire une garantie pour un observatoire autonome. README resté centré sur 1.0, donc notes de release prioritaires et paquet/catalogue à recontrôler avant publication. Aucun compte utilisé ni commande distante envoyée."
+    },
+    {
+      "id": "nina-33-development-sequencer-history-hubs",
+      "title": "Ressource de développement — N.I.N.A. 3.3 reste une nightly, sans nouvelle date de sortie établie",
+      "source": "https://nighttime-imaging.eu/download/",
+      "source_date": null,
+      "discovered_at": "2026-12-04",
+      "kind": "ressource-a-decouvrir",
+      "status": "development-release-date-unconfirmed",
+      "version": "stable 3.2.0.9001; RC 3.2.1.3002; nightly 3.3.0.1074",
+      "angle": "Poursuivre la piste du cœur en séparant la stable 3.2, la candidate HF1 RC2 et la nightly 3.3 ; ne pas transformer la présence de nouveaux textes dans les changelogs en annonce datée.",
+      "verification": "Page de téléchargement et trois liens de changelog ouverts et lus dans les sections courantes (3.2, HF1 et début 3.3). La page propose stable 3.2.0.9001, 3.2 HF1 RC2 3.2.1.3002 et nightly #74/3.3.0.1074 ; les URL de notes peuvent évoluer et ne donnent pas ici de date de première distribution des fonctions. Vérification des correctifs autofocus, flats, pilotes et évolutions du séquenceur/hubs ; aucune datation déduite d’un commit ou d’une consultation. L’historique Undo/Redo conserve les modifications en mémoire ; un hub de sécurité n’est sûr que si tous ses membres sont connectés et sûrs. Les changements 3.3 restent expérimentaux et ne justifient aucune migration de production. La RC était déjà présentée en 001, la ressource ne doit pas devenir un recyclage d’actualité."
+    }
+  ],
+  "decision": "off-week",
+  "coverage_notes": "Passe N.I.N.A. indépendante réalisée après l’enregistrement de la veille PixInsight. Contrat et configuration lus ; éditions 001–004, soumissions 001–004, historique propre et veilles du 6 novembre, 20 novembre et 4 décembre inspectés. Aucun nouveau pending ni snapshot du jour avant écriture. Ancrage du 30 octobre : créneau courant du 11 décembre déjà pourvu par 004 ; le 18 décembre est hors des sept premiers jours. Prochain créneau le 25 décembre, sous réserve de matière après nouvelle vérification. Pas de numéro consommé, pas de soumission de publication, de déploiement ou de Discord. Cœur : téléchargement et sections courantes des trois changelogs contrôlés séparément ; aucune version de développement promue stable. Recherche spécifique des plugins : arbre complet du catalogue officiel et commits depuis le 4 décembre examinés, puis sources originales de Multi-Filter Sky Flats, Sequencer+, TPPA, Livestack, Lumix, Mosaic Planner Bridge et PlanAstro lues selon les détails des candidats. L’admission au catalogue ne sert jamais de date de sortie auteur. Releases QSM toujours 1.4.4.2, Observatory Planner toujours 1.2.0.0 et Ground Station 3.2.2.0/3.3.0.5 revérifiées : sujets de 004 non recyclés. Target Scheduler : notes originales et guide Target Planning (planification des nuits et des périodes d’acquisition) relus ; 5.11 du 5 novembre pour N.I.N.A. 3.3 reste un ancien sujet, pas une nouveauté de décembre. Hocus Focus : releases encore 4.0.0.21 du 16 octobre sans notes ; guide original autofocus relu sur réglages, binning, validation HFR et relecture d’une séance, sans date de publication ni attribution de toutes ses fonctions à cette release. Recherche dédiée des tutoriels, méthodes et expériences : documentation officielle autofocus et guide Asterism original de février 2026 consultés ; ils restent des références anciennes ou non datées. Le retour réel sur les flats des 16–17 décembre est une expérience documentée de l’auteur, pas un test de notre part. Les résultats d’annuaires et forums servent de pistes, pas de preuve ; les autres entrées repérées dans le catalogue (Log Viewer, Open Planetarium, Mode Debutant, DeepSkyLog, Unphased Nights, ninaAPI) ne sont pas déclarées vérifiées dans leurs dépôts et ne sont pas retenues comme actualités validées. Lacunes : site de documentation Sequencer+ rendu en JavaScript non consultable en texte ; README Lumix contredit le manifeste sur le redémarrage, limites précisées ; accès initiaux API Lumix en 503 puis récupération au tag réussie ; chemins supposés de manifestes joints Lumix/Mosaic en 404, remplacés par leurs vrais manifestes du catalogue ; aucun coût du service PlanAstro vérifié. Aucun Discord privé lu, vidéo inaccessible visionnée, compte externe ouvert, logiciel testé, image mesurée ou matériel piloté. Les histoires des autres newsletters n’ont servi d’aucune exclusion ; généraliste intégralement préservée."
+}
