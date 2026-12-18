@@ -1,0 +1,80 @@
+{
+  "series": "pixinsight",
+  "checked_at": "2026-12-18",
+  "decision": "off-week",
+  "candidates": [
+    {
+      "id": "pixinsight-196-1725-blink-dual-narrowband",
+      "title": "18 décembre 2026 — Blink approfondit l’inspection des poses et WBPP traite les gradients dual-band",
+      "source": "https://pixinsight.net/dev/index.php?articles/pixinsight-1-9-6-build-1725-released.36/",
+      "source_date": "2026-12-18",
+      "discovered_at": "2026-12-18",
+      "kind": "actualite",
+      "status": "released",
+      "version": "1.9.6 build 1725; WBPP 3.4.0",
+      "angle": "Évolution depuis Blink de 1723 : examiner les mesures et les traînées ; corriger les références de normalisation des images couleur H-alpha/OIII avec le mode Dual narrowband.",
+      "verification": "Annonce intégralement lue via HTTP, date absolue HTML 18 décembre 2026 11:20 UTC contrôlée, disponibilité Linux/macOS/Windows annoncée. Blink trie par mesure, affiche différences/échelles/fréquences et suggère des rejets, sans rejeter automatiquement. MultiscaleGradientCorrection et WBPP 3.4.0 proposent Dual narrowband ; référence MARS ou image utilisateur. Installation manuelle du cœur. Correctifs mémoire GPU MLDenoise/MLStarExtraction et normalisation Apple silicon, corrections des icônes WBPP 3.3.0 et des raccords de mosaïque documentés. Les modules construits avec cette API exigent 1725 et ne chargent pas sous 1723 ou antérieure : pas de compatibilité universelle des extensions déduite. Pas de benchmark ni traitement exécuté."
+    },
+    {
+      "id": "astro-codex-1021-processing-companion",
+      "title": "18 décembre 2026 — Astro Codex propose un parcours de traitement à partir de l’image",
+      "source": "https://miklosoft.se/tools/astro-codex/",
+      "source_date": "2026-12-18",
+      "discovered_at": "2026-12-18",
+      "kind": "actualite",
+      "status": "published-author-date-unsigned-repository",
+      "version": "1.0.21",
+      "angle": "Un script gratuit qui mesure l’image et ouvre une carte des étapes de traitement dans le navigateur ; les réglages restent des points de départ.",
+      "verification": "Page originale complète et index updates.xri lus : 1.0.21 du 18 décembre et paquet daté concordants. L’ancienne URL Exposure Check redirige désormais vers Astro Codex ; index décrit explicitement son remplacement, conserver ce lien de filiation éditoriale. Minimum PixInsight 1.9.4 ; Edge/Chrome pour surveiller le dossier local, autres navigateurs limités à une image. GPL-3.0, dépôt annoncé non signé, données d’analyse locales sans pixels selon l’auteur, aucune indépendance de ces déclarations garantie. Le guide peut proposer RC Astro commercial ; alternatives natives/StarNet indiquées, StarNet restant tiers. Ni qualité de recommandation ni confidentialité en exécution testées. Ne pas promettre un traitement autonome ou un résultat fini garanti."
+    },
+    {
+      "id": "zwo-jason-marriott-orion-core-20261214",
+      "title": "14 décembre 2026 — Protéger le cœur d’Orion avec poses courtes et masque de luminosité",
+      "source": "https://www.zwoastro.com/2026/12/14/post-precessing-tutorial-reveal-the-trapeziums-detail-in-orions-bright-core-with-pixinsight/2/",
+      "source_date": "2026-12-14",
+      "discovered_at": "2026-12-18",
+      "kind": "nouveau-tutoriel",
+      "status": "published-tutorial-version-unconfirmed",
+      "version": null,
+      "angle": "Méthode originale de Jason Marriott publiée par ZWO : étirement contrôlé puis HDRMultiscaleTransform sous masque pour le Trapèze.",
+      "verification": "Texte intégral lu : publication du 14 décembre, exemple de poses 5 s, séquence de SPCC, GeneralizedHyperbolicStretch, RangeSelection et HDRMultiscaleTransform. Versions des outils non précisées, dépendances RC Astro commerciales facultatives et GraXpert à ne pas confondre avec l’intégration PixInsight retirée. Les valeurs BlurX/NoiseX et drizzle 2–3× sont des réglages de l’auteur, pas une prescription générale ; prérequis dithering/échantillonnage et compatibilité des numéros à consolider si retenu. Aucun assemblage de poses courtes/longues effectivement décrit : ne pas inventer une composition HDR multi-exposition. Publication du tutoriel distincte de la date des acquisitions, inconnue. Aucun résultat testé."
+    },
+    {
+      "id": "tg-astro-bucket-list-planning-resource",
+      "title": "Ressource — Astro Bucket List 0.57.2 prépare la nuit et estime le temps du retournement",
+      "source": "https://norman123al.github.io/TGScripts/TGScripts_repository/doc/scripts/AstroBucketList/AstroBucketList.html",
+      "source_date": null,
+      "discovered_at": "2026-11-06",
+      "kind": "ressource-a-decouvrir",
+      "status": "documented-resource",
+      "version": "0.57.2",
+      "angle": "Planifier les filtres selon visibilité, horizon et crépuscule ; distinguer une pause de retournement estimée d’un pilotage de monture.",
+      "verification": "Catalogue actuel et sections du guide prérequis, sauvegarde et planification relus. Minimum désormais PixInsight 1.9.6 build1723 ; ancien minimum1719 à ne plus reprendre. Estimate meridian flip ajoute une durée choisie au transit supérieur, sans données temps réel ni commande de monture. Éphémérides/horizon géométriques, pas prévision météo ou mécanique. Sauvegarde .sol.bak, services SIMBAD/DSS externes. Le 12 décembre du catalogue est le dernier commit du fichier, pas la première sortie. Piste déjà suivie, identité conservée."
+    },
+    {
+      "id": "tg-sqr-0783-trail-masks-reviewed-integration",
+      "title": "Ressource — Subframe Quality Review 0.88.10 examine aussi les poses rejetées",
+      "source": "https://norman123al.github.io/TGScripts/TGScripts_repository/doc/scripts/SubframeQualityReview/SubframeQualityReview.html",
+      "source_date": null,
+      "discovered_at": "2026-12-04",
+      "kind": "ressource-a-decouvrir",
+      "status": "documented-resource",
+      "version": "0.88.10",
+      "angle": "Prolonger l’angle non publié de réparation/réintégration : préparer une copie calibrée et recalée d’une pose prometteuse au lieu de prendre son rejet pour définitif.",
+      "verification": "Catalogue et sections du guide sur revue, rejet, Prepare recovery et intégration relus ; minimum PixInsight1.9.6 build1723 + ImageAnalysis. Prepare recovery prépare une copie, compare au master et masque les bords non couverts ; décision à inspecter. REVIEW n’est pas un déplacement automatique. Opérations sur originaux soumises à confirmation, reprises et journaux à vérifier avant conseil détaillé. La date13décembre est un commit, pas première sortie. Évolution depuis0.55.3 publiée en002 et0.78.3 en réserve ; nouveau sujet et angle nécessaires si publication. Aucun fichier déplacé, aucune réparation ni réintégration testée."
+    },
+    {
+      "id": "autointegrate-1901-library-dependencies",
+      "title": "9 décembre 2026 — AutoIntegrate 1.90.1 retire ses dépendances aux scripts ImageSolver et AnnotateImage",
+      "source": "https://github.com/jarmoruuth/AutoIntegrate/releases/tag/v1.90.1",
+      "source_date": "2026-12-09",
+      "discovered_at": "2026-12-18",
+      "kind": "actualite",
+      "status": "released-author",
+      "version": "1.90.1",
+      "angle": "Suivre la compatibilité du script d’automatisation du traitement et ses dépendances, sans déduire une garantie pour la build1725.",
+      "verification": "Release GitHub originale et guide auteur lus. published_at=9décembre20:21UTC, non prerelease ; note spécifique courte : suppression des dépendances aux deux scripts. Guide : gratuit, minimumPixInsight1.9.4, mono/couleur/narrowband, plugins RC Astro facultatifs, ne remplace pas WBPP selon l’auteur. L’exposé du site annonce1.90 tandis que la release porte1.90.1 ; vérifier la copie distribuée avant conseil. Aucune compatibilité native1725 ni effet sur performances démontré, pas de test."
+    }
+  ],
+  "coverage_notes": "Recherche PixInsight autonome terminée avant N.I.N.A. Contrat et configuration lus en premier ; quatre éditions réelles001–004, quatre soumissions concordantes, historique propre et veilles6/20novembre et4décembre inspectés. Pas de soumission en attente ni snapshot18décembre. Au18décembreEurope/Paris : slot11décembre déjà publié, fenêtre terminée17décembre ; prochaine ouverture25décembre, aucun numéro consommé. Recherche primaire du4au18décembre : index officiel puis annonce1725 récupérée dans son intégralité avec datetime absolu ; 1723/WBPP3.3.0 relus pour distinguer l’évolution de1725/WBPP3.4.0. Blink/MLStarExtraction1723, RC Astro2.7.0 du8décembre et Views Propagator1.0.0 du29novembre déjà couverts en004, non répétés sans angle nouveau. RC Astro historique complet relu : toujours2.7.0, pas nouveau modèle annoncé. StarNet2/DeepSNR matrices/modules spécifiques intégralement relus : toujours paquets27novembre, PI≥1.9.6, architectures et traitement inchangé distingués. C_Rinconlab README et XML actuels relus : même paquet29novembre, RGB Ha Blend0.15.9 et Focal Length Blend0.11.14 inchangés, anciennes pistes non promues en nouveautés de décembre. TGScripts catalogue et sections ciblées des guides Astro Bucket List/SQR relus, dates de commit explicitement distinguées des sorties ; dépendance BlurXTerminator commercial pour LRGB Deconvolution Match1.15.1 et autres outils tiers non assimilés au cœur. AutoIntegrate API Releases et guide originaux lus :1.90.1 du9décembre, pas de nouvelle release postérieure ; anciennes versions de test non qualifiées de stables sur leur seul numéro. Ancienne piste Exposure Check remontée à la page redirigée Astro Codex et à l’index actuel, nouvelle date/version vérifiées sans supposer la stabilité des réglages proposés. Recherche méthodes, tutoriels et retours documentés : guide original Jason Marriott/ZWO du14décembre entièrement lu, paramètres auteur et versions inconnues consignés. Cours Masters of PixInsight et posts Patreon découverts par recherche mais contenus premium/vidéos non consultés, annonce de séance du15décembre non confondue avec compte rendu. Guides/annuaires tiers non utilisés comme preuves de nouvelle release. SyQon site actuel accessible et lu, décrit applications autonomes et modèles ; pas de conclusion nouvelle sur le statut de son module PixInsight tirée de cette seule page. Aucun logiciel, modèle, signature, benchmark ni traitement d’image testé, aucune vidéo ou discussion privée consultée. Veille documentaire immuable uniquement, aucun déploiement, envoi Discord, contenu final ou historique modifié ; aucune exclusion fondée sur une autre série."
+}
