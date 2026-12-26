@@ -1,5 +1,5 @@
 {
-  "last_issue": 14,
+  "last_issue": 15,
   "topics": {
     "blurxterminator-ml5": {
       "issue": 1,
@@ -1096,6 +1096,94 @@
       "version": null,
       "source": "https://www.qhyccd.cn/chatcosmos/",
       "angle": "Linux ARM acquisition with conversational agent and manual mode"
+    },
+    "pixinsight-196-1725-polyhedrons": {
+      "issue": 15,
+      "date": "2026-12-18",
+      "status": "released",
+      "version": "1.9.6 build 1725",
+      "source": "https://pixinsight.net/dev/index.php?articles%2Fpixinsight-1-9-6-build-1725-released.36%2F=",
+      "angle": "Shareable process polyhedrons and Markdown documentation"
+    },
+    "mlastro-trinity-sunflower-preorders-dec23": {
+      "issue": 15,
+      "date": "2026-12-23",
+      "status": "preorder; manufacturer specifications; shipping estimated",
+      "version": "Trinity batch 2 / Sunflower batch 3",
+      "source": "https://mlastro.com/product/mlastro-trinity/",
+      "angle": "Modular strain-wave travel mount and actual opening of standalone guider preorders"
+    },
+    "setiastrosuitepro-235-spcc-cli": {
+      "issue": 15,
+      "date": "2026-12-22",
+      "status": "released; optional licensed AI5 models",
+      "version": "2.3.4 / 2.3.5",
+      "source": "https://github.com/setiastro/setiastrosuitepro/releases/tag/V2.3.5",
+      "angle": "Overhauled spectrophotometric calibration for OSC, narrowband, CLI pipeline and AI5 satellite rejection"
+    },
+    "astro-codex-1037-dec20": {
+      "issue": 15,
+      "date": "2026-12-20",
+      "status": "released; independent unsigned repository",
+      "version": "1.0.37",
+      "source": "https://miklosoft.se/tools/astro-codex/",
+      "angle": "Local image analysis and equipment-specific processing guide in PixInsight"
+    },
+    "dspx-beta44-50-history-layer-styles": {
+      "issue": 15,
+      "date": "2026-12-22",
+      "status": "beta",
+      "version": "1.0.0 Beta 44–50",
+      "source": "https://www.deepskycolors.com/astro/docs/tools/DSPX/main/release-notes.html",
+      "angle": "Editable execution history, layered recomputation and Photoshop layer styles"
+    },
+    "stackingwizard-12-comet-dec19": {
+      "issue": 15,
+      "date": "2026-12-19",
+      "status": "beta",
+      "version": "1.2 beta",
+      "source": "https://astrowizard.lukomatico.com/",
+      "angle": "Comet and star registration with three outputs and faster drizzle"
+    },
+    "apt-490-stellar-flux-analysis": {
+      "issue": 15,
+      "date": "2026-12-19",
+      "status": "released",
+      "version": "4.90",
+      "source": "https://astrophotography.app/usersguide/what_is_new_.htm",
+      "angle": "Sensor region analysis, stellar flux monitoring, INDIGO Solver and meridian flip improvements"
+    },
+    "nina-planastro-1201-remote-control": {
+      "issue": 15,
+      "date": "2026-12-23",
+      "status": "released; manifest merged; remote control opt-in",
+      "version": "1.2.0.1",
+      "source": "https://github.com/isbeorn/nina.plugin.manifests/pull/847",
+      "angle": "Opt-in remote sequence and equipment control with outgoing HTTPS and local guardrails"
+    },
+    "warpstacker-01817-dense-flow": {
+      "issue": 15,
+      "date": "2026-12-22",
+      "status": "early open-source release; author-reported tests",
+      "version": "0.18.17",
+      "source": "https://github.com/pemfue/WarpStacker/releases/tag/v0.18.17",
+      "angle": "Dense optical-flow lucky imaging and lunar/planetary community examples"
+    },
+    "comet-c2024t5-witchhead-dec31": {
+      "issue": 15,
+      "date": "2026-12-01",
+      "status": "predicted imaging opportunity",
+      "version": null,
+      "source": "https://alpo-astronomy.org/content/Comets/Newsletters/2026/2026-12.pdf",
+      "angle": "Comet crossing Witch Head reflection nebula; faint broadband imaging challenge"
+    },
+    "app-beta50-dec24-release-preparation": {
+      "issue": 15,
+      "date": "2026-12-24",
+      "status": "beta available; stable 2.0.0 in preparation",
+      "version": "2.0.0-beta50",
+      "source": "https://www.astropixelprocessor.com/community/recent/",
+      "angle": "New parallel sorting engine and December 24 nearing-release update"
     }
   }
 }
