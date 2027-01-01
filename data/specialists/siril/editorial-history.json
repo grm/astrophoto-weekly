@@ -1,5 +1,5 @@
 {
-  "last_issue": 4,
+  "last_issue": 5,
   "topics": {
     "siril-145-stacking-python-maintenance": {
       "issue": 1,
@@ -80,6 +80,14 @@
       "version": "2.7.0",
       "source": "https://www.rc-astro.com/version-history/",
       "angle": "8 décembre : vérification des modèles avant utilisation dans la CLI appelée par Siril, sans nouveau modèle ni gratuité des licences."
+    },
+    "siril-amsp-2018-fits-extension-calibration-checks": {
+      "issue": 5,
+      "date": "2027-01-01",
+      "status": "documented-source-release-day-unconfirmed",
+      "version": "2.0.18",
+      "source": "https://gitlab.com/free-astro/siril-scripts/-/commit/0f7832b1b7205609fcb3c265e95f2fdf91995862",
+      "angle": "Dossier non daté comme sortie : recherche .fit/.fits, diagnostic d’un groupe sans images et contrôle des masters ; avertissement 2.0.14 explicitement ancien."
     }
   }
 }
