@@ -1,5 +1,5 @@
 {
-  "last_issue": 3,
+  "last_issue": 4,
   "topics": {
     "rcastro-2610-photoshop-hdr-clipping": {
       "issue": 1,
@@ -64,6 +64,22 @@
       "version": "1.19.0",
       "source": "https://www.thenightmap.com/guides/astrocooker-manual",
       "angle": "Ressource non datée : calques des paysages nocturnes, programme autonome RC Astro facultatif, recalcul Rebuild Finishing et remplacement du masque High Pass ; limite des données non linéaires."
+    },
+    "astrotools-123-star-trails-recovery-gap-choice": {
+      "issue": 4,
+      "date": "2027-01-01",
+      "status": "released-commercial-plugin",
+      "version": "1.2.3",
+      "source": "https://jakobsahnerphotography.com/astro-tools/changelog",
+      "angle": "Sortie du 20 décembre : Star Trails retire les traces et estime les étoiles masquées ; comblement des pauses facultatif, limites de formats et compatibilité Photoshop 24.2."
+    },
+    "halfmoon-20261222-two-mask-camera-raw-star-protection": {
+      "issue": 4,
+      "date": "2027-01-01",
+      "status": "new-tutorial-written-transcript-read",
+      "version": null,
+      "source": "https://www.halfmoonastro.com/tutorials/photoshop-camera-raw-nebula-star-mask/",
+      "angle": "Tutoriel du 22 décembre : masque Luminance Range dans Camera Raw et masque inversé des filtres dynamiques ; gaz brillant également affecté, masque partagé et figé, versions exactes non précisées."
     }
   }
 }
