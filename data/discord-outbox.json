@@ -164,7 +164,9 @@
     {
       "series": "photoshop-astro",
       "slug": "004",
-      "status": "sending"
+      "status": "sent",
+      "message_id": "1588568448068485200",
+      "channel_id": "1588568448068485200"
     }
   ]
 }
