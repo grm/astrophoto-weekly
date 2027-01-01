@@ -1,0 +1,128 @@
+{
+  "series": "nina",
+  "checked_at": "2027-01-01",
+  "candidates": [
+    {
+      "id": "qsm-2000-stable-host-simple-settings",
+      "title": "27 décembre 2026 — QSM 2.0.0.0 : contrôler les poses aussi sous N.I.N.A. stable",
+      "source": "https://github.com/astropuzzo/QualitySessionMeter/releases/tag/2.0.0.0",
+      "source_date": "2026-12-27",
+      "discovered_at": "2027-01-01",
+      "kind": "actualite",
+      "status": "released-plugin-stable-host-supported",
+      "version": "2.0.0.0; 1.5.0.0",
+      "angle": "QualitySessionMeter, plugin de contrôle des poses, élargit la compatibilité et propose trois niveaux de réglage.",
+      "verification": "Release originale du 27 décembre 22:50 UTC, README, SETTINGS et partie METRICS au tag lus ; manifeste officiel 2.0.0.0 inspecté séparément des anciens manifestes nightly. 2.0.0.0 exige N.I.N.A. 3.1.0.9001 et fonctionne sous 3.2 stable comme 3.3 nightly ; 1.5.0.0 cible 2.1 et ultérieur. Ne plus reprendre l’ancienne restriction nightly ni confondre SDK de compilation .NET 10 et runtime utilisateur. Simple propose Tolerant/Balanced/Strict, Expert tous les seuils. Halo rejeté à 3× en Balanced, pas un seuil universel (autres niveaux différents). Le verdict dépend des contrôles, pas du score seul ; premières poses provisoires réévaluées. Les images ne sont pas supprimées ; renommage/déplacement optionnels et annulables selon l’auteur. Apache-2.0. Nouvel angle matériel après 004, pas répétition du poids de signal."
+    },
+    {
+      "id": "observatory-planner-1300-night-preview",
+      "title": "28 décembre 2026 — Observatory Planner 1.3.0.0 : examiner la nuit prévue sans changer la progression",
+      "source": "https://github.com/nikunj3685/nina-observatory-planner/releases/tag/1.3.0.0",
+      "source_date": "2026-12-28",
+      "discovered_at": "2027-01-01",
+      "kind": "actualite",
+      "status": "released-plugin",
+      "version": "1.3.0.0",
+      "angle": "Le plugin de planification d’acquisition ajoute Night preview, une prévisualisation chronologique des cibles et étapes.",
+      "verification": "Release 28 décembre 16:09 UTC : section 1.3.0.0 lue intégralement, README au tag consulté. Minimum documenté N.I.N.A. 3.2.0.9001. Night preview calcule sur copies : ne change pas la progression selon l’auteur. Estimation avec 3 minutes par cible pour pointage/centrage/guidage et environ 10 secondes par pose ; pas un horaire garanti. La limite solaire Night définit le créneau du calcul. Start/End affichent heure et altitude ; le côté du méridien est conservé après validation d’une limite. Un objet plus prioritaire qui devient visible n’interrompt pas celui en cours. Ne pas attribuer à cette version l’usage de l’horizon comme veto, non établi. Aucun observatoire piloté."
+    },
+    {
+      "id": "astro-pm-1820-parked-mount-retries",
+      "title": "29 décembre 2026 — Astro PM 1.8.2.0 : attendre le déparcage et réessayer un pointage",
+      "source": "https://github.com/Josh-Jones-76/AstroPM.NINA.Plugin/releases/tag/1.8.2.0",
+      "source_date": "2026-12-29",
+      "discovered_at": "2027-01-01",
+      "kind": "actualite",
+      "status": "released-plugin-commercial-service-required",
+      "version": "1.8.2.0",
+      "angle": "Le plugin de liaison au gestionnaire de projets Astro PM conserve un bloc pendant certaines indisponibilités de la monture.",
+      "verification": "Release originale du 29 décembre 20:04 UTC et README au tag lus. Si la monture est parquée, le bloc attend un déparcage : le plugin ne la déparque pas lui-même. Échecs de pointage/centrage : essais rapprochés puis toutes les 15 minutes tant que la fenêtre permet une pose, au lieu d’abandonner après dix essais. Arrêt/reprise retrouve le bloc, raison d’un saut conservée. Messages de panne du service distingués d’un problème de pare-feu. Minimum N.I.N.A. 3.0.0.9001, compte/licence Astro PM commercial requis. README reste centré sur l’import de cadrage ; les nouveautés d’exécution sont attestées par la release, non par un test. Angle distinct de la limite d’altitude publiée en 003."
+    },
+    {
+      "id": "planastro-1200-remote-control",
+      "title": "20 décembre 2026 — PlanAstro 1.2.0.1 : activer volontairement le pilotage, profil par profil",
+      "source": "https://github.com/PlanAstro/nina-plugin-planastro/releases/tag/v1.2.0.1",
+      "source_date": "2026-12-20",
+      "discovered_at": "2026-12-18",
+      "kind": "actualite",
+      "status": "released-plugin-in-catalog",
+      "version": "1.2.0.1",
+      "angle": "Actualiser la piste de commande distante : les commandes ne sont plus activées par défaut, contrairement à 1.2.0.0 examinée le 18 décembre.",
+      "verification": "Release originale publiée le 20 décembre 13:16 UTC ; changelog au tag daté 17 décembre, README et manifeste catalogue 1.2.0.1 lus. 1.2.0.0 n’a jamais été au catalogue selon le changelog ; 1.2.0.1 l’est désormais. Minimum 3.1.2.9001, plugin MIT, service/compte PlanAstro et appairage requis ; tarification du service non vérifiée. Allow control from PlanAstro (autorisation de commande distante) désactivé jusqu’au choix du profil. Réchauffement doit réussir et aucune séquence ne doit tourner avant déconnexion générale. Arrêt/réinitialisation concernent Advanced ; Simple est affiché mais arrêté dans N.I.N.A. Start saute toujours la checklist locale selon le changelog : limite à rappeler avant recommandation. Aucun compte utilisé ni commande envoyée."
+    },
+    {
+      "id": "multi-filter-sky-flats-0121-twilight-runs",
+      "title": "23 décembre 2026 — Multi-Filter Sky Flats : choisir une cible d’histogramme par filtre",
+      "source": "https://github.com/jewzaam-labs/nina-multi-filter-sky-flats/releases/tag/0.1.24.0",
+      "source_date": "2026-12-23",
+      "discovered_at": "2026-12-18",
+      "kind": "actualite",
+      "status": "early-author-release-catalog-lags-latest",
+      "version": "0.1.24.0; 0.1.25.0",
+      "angle": "Le plugin de flats au crépuscule ajoute Target % par filtre, sans changer nécessairement la cible commune.",
+      "verification": "Identité de la piste précédente conservée. Release 0.1.24.0 publiée le 22 décembre 23:55 UTC, soit le 23 décembre à Paris ; 0.1.25.0 du 29 décembre n’ajoute qu’un logo dans le changelog fonctionnel. Notes et guide au tag 0.1.25.0, manifeste catalogue 0.1.24.0 lus : minimum N.I.N.A. 3.2.0.9001. Target % vide hérite de la cible globale ; intervalle 5–95, employé pour la mesure de contrôle, le passage à Sky Flat et la capture. Anciennes séquences sans champ chargées avec valeur vide. Autre limite importante documentée : renommage d’assembly depuis 0.1.17 casse le chargement des séquences encore enregistrées avec l’ancien nom ; ne pas promettre une migration universelle. Pointage, suivi et limites solaires restent configurés dans N.I.N.A. Aucun flat ni migration testé."
+    },
+    {
+      "id": "night-manager-258-account-change-queues",
+      "title": "31 décembre 2026 — The Night Manager : ne pas transmettre l’attente d’un compte au suivant",
+      "source": "https://github.com/phillippeaichinger-cyber/the-night-manager/releases/tag/v2.5.8",
+      "source_date": "2026-12-31",
+      "discovered_at": "2027-01-01",
+      "kind": "actualite",
+      "status": "released-plugin-service-beta",
+      "version": "2.5.8.0 for NINA 3.2; 2.6.1.0 for NINA 3.3",
+      "angle": "Ce plugin de suivi sur téléphone purge les données en attente lors d’un changement de compte.",
+      "verification": "Release originale publiée le 31 décembre 00:52 UTC ; changelog daté 30 décembre, README et deux manifestes lus. Branche 2.5.8.0 : minimum 3.2.0.9001 ; 2.6.1.0 : minimum 3.3.0.1060 nightly. Même source, deux hôtes, pas deux nouvelles versions stables de N.I.N.A. Unpair ou changement de compte efface files en attente et données internes de session pour tous les profils du PC ; images et données N.I.N.A./Target Scheduler restent selon l’auteur. Une réassociation au même compte sans Unpair conserve l’attente. Les mesures d’équipement locales peuvent être réutilisées et l’historique Target Scheduler est envoyé au nouvel appairage : ne pas annoncer un effacement absolu de toute trace. Application et compte externes requis ; fonctions Pro nommées dans le README, service encore en bêta, prix non consolidés. Toutes les commandes distantes ne sont pas activées par défaut sur nouvelle installation ; anciennes préférences peuvent persister. Aucune livraison ni purge exécutée."
+    },
+    {
+      "id": "powerups-bridge-1010-trigger-conversion",
+      "title": "23 décembre 2026 — Powerups Migration Bridge 1.0.1.0 : retrouver les étapes masquées dans les déclencheurs",
+      "source": "https://github.com/isbeorn/nina.plugin.powerupsmigrationbridge/releases/tag/1.0.1.0",
+      "source_date": "2026-12-23",
+      "discovered_at": "2027-01-01",
+      "kind": "actualite",
+      "status": "released-plugin-nina-33-nightly-only",
+      "version": "1.0.1.0",
+      "angle": "Ce plugin aide à convertir les séquences de Powerups abandonné vers les instructions natives de N.I.N.A. 3.3.",
+      "verification": "Release originale du 23 décembre 22:56 UTC et README au tag lus ; manifeste minimum 3.3.0.1068. Affiche les instructions encapsulées dans les déclencheurs et If, élargit conversion et messages Ground Station 3.3.0.4/5. Dans 1.0, les contenus paraissaient vides mais n’étaient pas perdus selon l’auteur. Migration best-effort, sauvegarde des originaux puis enregistrement normal volontaire ; les étapes non converties gardent besoin du bridge. Installer à la place du Powerups original, revue des séquences nécessaire ; pas de garantie de conversion complète et pas de maintenance future annoncée. Ne pas confondre ce produit et Sequencer+. Aucune migration ou procédure de sécurité testée."
+    },
+    {
+      "id": "dome3d-1100-roof-visualization",
+      "title": "31 décembre 2026 — Dome3D 1.1.0.0 : représenter un toit roulant et voir les occultations du modèle",
+      "source": "https://github.com/Adler6907/NINA-Dome3D/releases/tag/v1.1.0.0",
+      "source_date": "2026-12-31",
+      "discovered_at": "2027-01-01",
+      "kind": "actualite",
+      "status": "released-plugin",
+      "version": "1.1.0.0",
+      "angle": "Le plugin de visualisation 3D de la monture et des instruments ajoute bâtiment, toit roulant et Telescope view.",
+      "verification": "Release auteur du 31 décembre 22:09 UTC, README au tag et manifeste lus ; admission catalogue le 1er janvier, dates distinctes. Minimum déclaré 3.0.0.1085. Telescope view (vue depuis les instruments) représente les occultations au centre et aux coins ; ouverture partielle symbolique. Correctif du miroir est/ouest des sites australs, réglages de compensation à revoir selon l’auteur. Les estimations d’écart entre tubes excluent caméras et porte-oculaires : le modèle ne vérifie pas le dégagement réel et n’est pas une protection anticollision. Aucun équipement requis pour l’aperçu hors ligne ; aucun test matériel effectué."
+    },
+    {
+      "id": "asterism-system-autofocus-20261219",
+      "title": "19 décembre 2026 — Retour documenté : l’autofocus Asterism pendant une longue observation",
+      "source": "https://first-light-systems.github.io/nina-scheduler-docs/AUTOFOCUS_GUIDE/",
+      "source_date": "2026-12-19",
+      "discovered_at": "2027-01-01",
+      "kind": "retour-documente",
+      "status": "documented-experiment-guide-publication-day-unconfirmed",
+      "version": "guide 2.0; plugin 5.9; server 4.48",
+      "angle": "Le guide du planificateur Asterism décrit un mode System pour coordonner la mise au point à l’échelle de la nuit.",
+      "verification": "Guide original version 2.0, mis à jour en décembre, et changelog documentaire 2.33 du 22 décembre consultés. Date du 19 décembre = nuit de l’expérience décrite, pas sortie d’un plugin ni publication du guide. L’auteur rapporte six autofocus réussis sur un télescope, dont quatre espacés de deux heures pendant une observation de dix heures ; résultat non reproduit. Trois modes distingués : System, Per observation, Managed by my sequence. System exige préparation des offsets de filtres et suppression des autofocus concurrents dans la séquence selon le guide. Échecs pendant une observation : reprises à 15/30/60 minutes, observation continue ; pas une promesse de mise au point permanente. Guide vise notamment N.I.N.A. 3.2 ; versions précises plugin/serveur à revalider ensemble avant installation. Ressource pour utilisateurs Asterism, pas nouveau moteur intégré au cœur de N.I.N.A."
+    },
+    {
+      "id": "nina-33-development-sequencer-history-hubs",
+      "title": "Ressource de développement — N.I.N.A. #76 ne devient pas une stable par changement de numéro",
+      "source": "https://nighttime-imaging.eu/download/",
+      "source_date": null,
+      "discovered_at": "2026-12-04",
+      "kind": "ressource-a-decouvrir",
+      "status": "development-release-date-unconfirmed",
+      "version": "stable 3.2.0.9001; RC 3.2.1.3002; nightly 3.3.0.1076",
+      "angle": "Conserver le repère des trois branches et suivre les corrections d’autofocus sans attribuer une date de sortie non établie.",
+      "verification": "Téléchargement direct et trois liens de changelog ouverts ; sections courantes 3.2, HF1 et début 3.3 examinées. Direct actuel #76/3.3.0.1076, alors que résultat indexé encore #75 : source directe privilégiée. HF1 RC2 reste candidate, 3.2 stable inchangée. Notes 3.3 : images instantanées dans l’historique HFR et exclusion des poses sans étoiles pour plusieurs mesures par position ; pas de premier jour de distribution confirmé. Les fichiers de notes peuvent évoluer à une URL inchangée. Aucune annonce datée dérivée d’un commit et aucune nightly recommandée en production."
+    }
+  ],
+  "decision": "off-week",
+  "coverage_notes": "Passe N.I.N.A. complète et indépendante commencée après l’enregistrement PixInsight, sans réutiliser sa sélection. Contrat/configuration, éditions finales 001–004, soumissions correspondantes, historique propre, veilles du 6/20 novembre et 4/18 décembre inspectés. Arbre initial sans édition/soumission supplémentaire ni snapshot du jour. Slot du 25 décembre hors de sa fenêtre depuis le 1er janvier ; même sans numéro 005 existant, pas de rattrapage hors créneau. Prochaine ouverture le 8 janvier 2027 après recherche fraîche. Cœur : page de téléchargement, stable, RC et nightly traités séparément ; sections courantes des trois changelogs lues, pas les dizaines de pages historiques. Catalogue officiel complet et vingt commits depuis le 18 décembre examinés, dates d’admission distinctes des sorties ; originaux QSM, Observatory Planner, Astro PM, PlanAstro, Multi-Filter Sky Flats, The Night Manager, Powerups Migration Bridge et Dome3D remontés aux releases, documentations et prérequis. Target Scheduler : toujours 5.11 du 5 novembre pour 3.3 nightly ; notes et guide Target Planning relus, ancien sujet non recyclé. Hocus Focus : releases encore 4.0.0.21 du 16 octobre sans notes ; guide autofocus relu sur validation, binning et Replay Saved AF, sans attribuer les fonctions à une nouvelle release. Séparation nette entre mise au point optique et sélection d’un champ d’interface. Sequencer+ encore 4.0.0.2 du 17 décembre, notes de migration recontrôlées ; TPPA 2.2.9.0 du 13 décembre et Livestack 1.1.6.0 du 17 décembre relus dans leurs métadonnées de release seulement, pas nouveaux articles. Autoguider Assistant 1.0.0.3 du 29 décembre : manifeste et release sans texte consultés, README supposé sur main en 404, changement fonctionnel non établi donc non retenu. Anti-Solar Target 0.1.1.0 : manifeste et releases lus, essais de l’auteur sans télescope, pas traité comme preuve d’un pointage sûr. Les autres entrées repérées (Astraeus, Night Summary, Unphased Nights, Prometheus et connecteurs) ne sont pas déclarées vérifiées dans leurs sources originales. Recherche dédiée de tutoriels, guides et expériences sur autofocus, planification et séquence : Asterism nouveau guide de décembre remonté au texte original et à son retour de nuit, contrairement à l’ancienne référence de février ; pas de nouveauté déduite des dates d’indexation. Aucun logiciel lancé, migration, acquisition, autofocus, caméra ou commande distante testé ; aucune discussion privée ou vidéo consultée, aucun compte ni message externe utilisé. Tous les candidats restent à recontrôler au prochain créneau. Aucune soumission, modification de contenu final ou d’historique, déploiement ou livraison Discord. L’historique généraliste et les autres séries ne sont jamais des listes d’exclusion."
+}
