@@ -1,0 +1,116 @@
+{
+  "series": "pixinsight",
+  "checked_at": "2027-01-01",
+  "candidates": [
+    {
+      "id": "pixinsight-196-1729-gpu-fallback-mosaics",
+      "title": "31 décembre 2026 — PixInsight 1729 : poursuivre les calculs quand la mémoire GPU manque",
+      "source": "https://pixinsight.net/dev/index.php?articles/pixinsight-1-9-6-build-1729-released.41/",
+      "source_date": "2026-12-31",
+      "discovered_at": "2027-01-01",
+      "kind": "actualite",
+      "status": "released-core",
+      "version": "1.9.6 build 1729",
+      "angle": "Repli en mémoire de l’ordinateur pour certaines opérations accélérées, déblocage des scripts multithreads et corrections de mosaïques.",
+      "verification": "Annonce intégralement lue en HTTP ; datetime absolu 31 décembre 12:10 UTC, pas « aujourd’hui » de l’extrait indexé. Installation manuelle du cœur pour utilisateurs licenciés. Le repli mémoire avec résultat identique est annoncé par l’équipe, pas mesuré ici. Free Models (libération des modèles) retire les modèles inutilisés de tous les outils ML concernés. AstrometricRegistration 1.1.3 égalise séparément les groupes sans chaîne de recouvrement ; MultiscaleGradientCorrection ne doit plus assombrir le bord des zones sans données. Correctif du blocage de fin de thread et des anciennes instances MultiscaleAdaptiveStretch. Ne pas promettre accélération ou compatibilité universelle des extensions."
+    },
+    {
+      "id": "pixinsight-196-1727-libraries-local-contrast",
+      "title": "26 décembre 2026 — PixInsight 1727 : ranger un traitement complet et comparer le contraste local",
+      "source": "https://pixinsight.net/dev/index.php?articles/pixinsight-1-9-6-build-1727-released.38/",
+      "source_date": "2026-12-26",
+      "discovered_at": "2027-01-01",
+      "kind": "actualite",
+      "status": "released-core-superseded-by-1729",
+      "version": "1.9.6 build 1727",
+      "angle": "Libraries (bibliothèques de traitement) regroupe processus, images et documents ; nouveaux outils natifs de contraste et aperçu comparatif.",
+      "verification": "Annonce et sections fonctionnelles lues ; datetime 26 décembre 17:12 UTC. Une bibliothèque embarque des copies, une référence d’image ne contient qu’un chemin et une vignette. LocalContrastTransformation offre un contraste local avec option Linear ; HDRMultiscaleTransform reçoit aperçu temps réel et option Linear. MultiscaleLinearTransform modifie les seuils de bruit : anciennes icônes à vérifier. Les propriétés sans halos et de conservation de linéarité sont celles de l’éditeur. 1729 lui succède ; ne pas conseiller l’ancienne build pour obtenir ces fonctions. Aucun traitement exécuté."
+    },
+    {
+      "id": "mars-dr2-u01-gradient-reference",
+      "title": "30 décembre 2026 — MARS DR2-u01 : étendre les références de correction des gradients",
+      "source": "https://pixinsight.net/dev/index.php?articles/mars-dr2-u-user-contributed-mars-data-release-2.40/",
+      "source_date": "2026-12-30",
+      "discovered_at": "2027-01-01",
+      "kind": "actualite",
+      "status": "released-database",
+      "version": "DR2-u01 1.0.0",
+      "angle": "Des références RGB du ciel austral et H-alpha du nord pour MultiscaleGradientCorrection, l’outil natif de correction des gradients.",
+      "verification": "Annonce, contenu, installation et exemples textuels lus ; datetime 30 décembre 22:02 UTC, soit 23:02 à Paris. Fichier 2,77 GiB, 572 références annoncées, couverture variable selon filtre et région, pas une couverture complète de toutes les bandes. Ajouter dans MARS Database Files avec Add XMARS Files, conserver MARS DR2 et retirer l’ancienne base utilisateur DR1 1.0.1 dont les données sont incluses. L’annonce dit aucune mise à jour logicielle requise ; pas de version minimale inventée. Sélection et contrôles manuels décrits par l’équipe, résultats d’auteurs non reproduits."
+    },
+    {
+      "id": "autointegrate-1901-library-dependencies",
+      "title": "25 décembre 2026 — AutoIntegrate 1.90.2 : utiliser les outils natifs récents",
+      "source": "https://github.com/jarmoruuth/AutoIntegrate/releases/tag/v1.90.2",
+      "source_date": "2026-12-25",
+      "discovered_at": "2026-12-18",
+      "kind": "actualite",
+      "status": "released-script",
+      "version": "1.90.2",
+      "angle": "Le script d’automatisation du traitement ajoute MLStarExtraction et le mode dual narrowband de correction des gradients.",
+      "verification": "Identité de la piste du 18 décembre conservée ; release originale du 25 décembre 18:29 UTC et README au tag lus. Remplacement de SubframeSelector par ImageAnalysis ; options MGC actualisées. À partir de la build 1725, le fichier de modèle peut être choisi dans les préférences des processus PixInsight. IMPORTANT : README au tag exige désormais PixInsight 1.9.6 build 1723 dès AutoIntegrate 1.90, contrairement à l’ancien minimum 1.9.4 retenu dans la veille précédente. Les fonctions particulières peuvent exiger une build plus récente. Script gratuit ; outils RC Astro facultatifs commerciaux. Pas de test ni garantie de résultat automatique."
+    },
+    {
+      "id": "astro-codex-1021-processing-companion",
+      "title": "20 décembre 2026 — Astro Codex 1.0.37 : guider le traitement depuis les mesures de l’image",
+      "source": "https://miklosoft.se/tools/astro-codex/",
+      "source_date": "2026-12-20",
+      "discovered_at": "2026-12-18",
+      "kind": "actualite",
+      "status": "author-release-unsigned-repository",
+      "version": "1.0.37",
+      "angle": "Suivre le compagnon de traitement gratuit, qui propose des parcours et paramètres sans modifier les pixels.",
+      "verification": "Page auteur intégralement lue : version et date affichées 20 décembre, paquet 1.0.37 ; minimum PixInsight 1.9.4, GPL-3.0. Dépôt annoncé non signé. Edge/Chrome pour surveiller le dossier local, autres navigateurs limités à une image. L’auteur décrit des fichiers de mesures sans pixels et un fonctionnement local ; aucune exécution ni confidentialité en fonctionnement vérifiée ici. Les réglages sont des points de départ. La page conserve StarNet2 parmi les alternatives tierces : ne pas le qualifier d’outil intégré. PDF non lu, détails différentiels 1.0.21–1.0.37 non établis : revérifier changelog avant article de nouveautés détaillé."
+    },
+    {
+      "id": "tg-lrgb-deconvolution-match-1201-reference",
+      "title": "Ressource — LRGB Deconvolution Match : rapprocher la finesse de la luminance et du RGB",
+      "source": "https://norman123al.github.io/TGScripts/TGScripts_repository/doc/scripts/LRGBDeconvolutionMatch/LRGBDeconvolutionMatch.html",
+      "source_date": null,
+      "discovered_at": "2027-01-01",
+      "kind": "ressource-a-decouvrir",
+      "status": "documented-resource-release-day-unconfirmed",
+      "version": "1.20.1",
+      "angle": "Mesurer les étoiles et halos de deux masters linéaires déjà recalés avant composition LRGB ; sauvegarder configuration et rapport.",
+      "verification": "Catalogue et sections du guide prérequis, préparation, calibration, optimisation, sorties et bibliothèque lus. Minimum PixInsight 1.9.5 et BlurXTerminator installé/licencié ; build 1727 pour centrage automatique, cercles de mesure et export en bibliothèque. Le script ne recale pas les données ; dimensions/grille commune requises. Sorties nouvelles ou application sur les entrées avec Undo documentées, non testées. REVIEW peut rester à l’arrêt de la recherche : pas une convergence garantie. Le 29 décembre du catalogue est une actualisation, pas première sortie confirmée. Script distinct de l’extension payante requise."
+    },
+    {
+      "id": "tg-sqr-0783-trail-masks-reviewed-integration",
+      "title": "Ressource — Subframe Quality Review : comparer les masters revus sur le même objet",
+      "source": "https://norman123al.github.io/TGScripts/TGScripts_repository/doc/scripts/SubframeQualityReview/SubframeQualityReview.html",
+      "source_date": null,
+      "discovered_at": "2026-12-04",
+      "kind": "ressource-a-decouvrir",
+      "status": "documented-resource-release-day-unconfirmed",
+      "version": "1.5.4",
+      "angle": "Comparer le rapport signal/bruit estimé sur une même région d’intérêt, plutôt que rejeter uniquement selon la finesse stellaire.",
+      "verification": "Catalogue et sections Import WBPP, Prepare recovery, Compare SNR et critères relus. Minimum build 1723 avec ImageAnalysis et bibliothèques d’astrométrie ; masque de ciel multi-échelle à partir de 1727. Compare SNR conserve l’original comme référence et partage la région d’intérêt entre versions ; images linéaires, mêmes dimensions/canaux. L’estimateur omet le bruit de photons de l’objet et les étoiles dans la région contribuent au signal : pas une mesure universelle de qualité. Masters non recadrés/non drizzlés pour la revue. Date 30 décembre du catalogue non assimilée à une sortie ; aucun déplacement, rejet ou réempilement effectué."
+    },
+    {
+      "id": "tg-astro-bucket-list-planning-resource",
+      "title": "Ressource — Astro Bucket List : conserver une liste et son plan d’observation",
+      "source": "https://norman123al.github.io/TGScripts/TGScripts_repository/doc/scripts/AstroBucketList/AstroBucketList.html",
+      "source_date": null,
+      "discovered_at": "2026-11-06",
+      "kind": "ressource-a-decouvrir",
+      "status": "documented-resource-release-day-unconfirmed",
+      "version": "1.5.6",
+      "angle": "Poursuivre la piste de planification et de rapports avec les nouvelles bibliothèques PixInsight.",
+      "verification": "Catalogue et sections prérequis, sauvegarde et limites de planification relus. Minimum désormais PixInsight 1.9.6 build 1727 avec V8 et composants standards ; ne pas conserver l’ancien minimum 1723. Sauvegarde .sol.bak remplace la sauvegarde précédente. Profils de site, horizon et fenêtres sont documentés, pas une prévision météo ou un contrôleur de monture. Guide long consulté par sections, pas déclaré lu intégralement ; nouvelles fonctions détaillées à vérifier avant publication. Date 30 décembre du catalogue n’établit pas le jour de première distribution."
+    },
+    {
+      "id": "halfmoon-20261220-nebula-stars-stretch",
+      "title": "20 décembre 2026 — Un tutoriel pour étirer séparément nébuleuse et étoiles",
+      "source": "https://www.halfmoonastro.com/tutorials/pixinsight-stretching-nebula-and-stars/",
+      "source_date": "2026-12-20",
+      "discovered_at": "2027-01-01",
+      "kind": "nouveau-tutoriel",
+      "status": "published-text-and-transcript-video-not-viewed",
+      "version": null,
+      "angle": "Contrôler le point noir et le halo stellaire avant une recomposition Screen, au lieu de recopier les nombres d’une autre image.",
+      "verification": "Page originale et explications textuelles lues, transcription partiellement lue ; vidéo non visionnée. Date du tutoriel affichée 20 décembre, version PixInsight exacte non fournie. HistogramTransformation, CurvesTransformation et PixelMath identifiés ; Screen désigne le mélange écran des deux images étirées. Données de départ déjà séparées par StarXTerminator commercial ; fichiers de pratique derrière adresse email non téléchargés, aucun compte ni message envoyé. L’auteur avertit que ses valeurs ne valent pas pour une autre acquisition. Les comparaisons et pixels noirs comptés sont ses résultats, pas ceux de la rédaction."
+    }
+  ],
+  "decision": "off-week",
+  "coverage_notes": "Recherche PixInsight achevée avant la passe N.I.N.A. Contrat/configuration, éditions finales 001–004, soumissions correspondantes, historique propre et veilles du 6/20 novembre, 4/18 décembre inspectés. Arbre initial : aucune édition ni soumission supplémentaire, aucun snapshot du jour. Ancrage 30 octobre : slot courant 25 décembre, fenêtre close le 31 ; le 1er janvier reste hors créneau même si le slot du 25 est vide. Prochaine ouverture le 8 janvier 2027, après nouvelle vérification. Annonces officielles 1727 et 1729 lues intégralement avec dates HTML absolues, MARS DR2-u lu sur contenu/installation/méthode ; WBPP examiné à travers les notes et correctifs du cœur. Recherche des quatorze jours précédents puis sources originales de scripts/modules. RC Astro toujours 2.7.0 du 8 décembre déjà traité en 004, historique relu ; StarNet2/DeepSNR modules PI toujours 2.6.2-0241/1.3.2-0147 du 27 novembre, matrice et prérequis relus, pas de confusion CLI/Photoshop. Index signé Crinconlab actuel daté 13 décembre, RGB Ha Blend 0.15.12 et autres versions : aucune nouvelle sortie récente déduite. AutoIntegrate release/README au tag, page Astro Codex, catalogue TGScripts et guides ciblés examinés. Les dernières dates de catalogue TGScripts ne prouvent pas des dates de première sortie. Recherche originale de méthodes : Half Moon Astro consulté, procédure écrite et une partie de la transcription, pas la vidéo ; guide WBPP d’Evan Tsai repéré mais accès direct 403, résumé indexé dit notes 2021–2024 révisées en décembre, donc pas un nouveau tutoriel daté. Ancien tutoriel Orion du 14 décembre non réannoncé comme récent ni prétendu revérifié intégralement. Les liens non retenus n’ont pas tous été lus. Aucun logiciel, modèle, acquisition ou benchmark testé, aucun Discord privé consulté. Aucune soumission, modification de contenu final, déploiement ou Discord ; exactement un snapshot immuable. Généraliste et autres historiques jamais utilisés comme exclusions."
+}
